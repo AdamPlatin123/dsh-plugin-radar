@@ -6196,7 +6196,7 @@
 - 🟩 `[可用]` [shellpower96-dsh-copy-document-preview](https://github.com/shellpower96/dsh-copy-document-preview) ★0 — One-click copy button for the DeepSeek Harness sidebar document preview: copies the previewed file's text to t
 - 🟩 `[可用]` [shengyvself-narrative-prompt-polish](https://github.com/shengyvself/narrative-prompt-polish) ★0 — DSH 插件：主输入框 ✨ 一键把草稿润色成清晰、可执行的提示词，经 better-sidebar 侧栏对话多轮打磨后回填
 - 🟩 `[可用]` [shenmy-git-dsh-weather-plugin](https://github.com/shenmy-git/dsh-weather-plugin) ★0 — DSH plugin: weather tool + immersive weather theming + FishLogo whale pet (theme/ambient/sound/HUD)
-- 🟩 `[可用]` [shenpingdd-wooden-fish-dsh](https://github.com/ShenpingDD/wooden-fish-dsh) ★0 — 🪵 电子木鱼桌宠 — A clickable wooden-fish desktop pet for the DeepSeek Harness web GUI
+- 🟩 `[可用]` [dsh-wooden-fish](https://github.com/ShenpingDD/dsh-wooden-fish) ★0 — 🪵 电子木鱼桌宠 — A clickable wooden-fish desktop pet for the DeepSeek Harness web GUI
 - ⬜ `[待定]` [shenshui-deng-napcat-qq-bridge](https://github.com/shenshui-deng/napcat-qq-bridge) ★0 — ? QQ ?? DSH:NapCat + OneBot ??????????
 - 🟩 `[可用]` [shijiacheng520-dsh-skill-groups](https://github.com/shijiacheng520/dsh-skill-groups) ★0 — DSH Desktop 技能分组选择器：输入框内分组浏览全部技能，自动分类 + 中文说明 + 搜索，一键插入
 - 🟩 `[可用]` [shijiezhiai-dsh-zhihu](https://github.com/shijiezhiai/dsh-zhihu) ★0 — 知乎热榜/推荐/搜索 + 站内阅读 + 面板内讨论 + 一键存 Obsidian，DeepSeek Harness 插件
@@ -7445,7 +7445,7 @@
 - 🟨 `[不兼容]` [compforge-baton](https://github.com/compforge/baton) ★9 — A terminal-native workspace for Codex, Claude Code, and DeepSeek Harness, built on durable cross-harness sessi
 - 🟨 `[不兼容]` [glfzr-dsh-file-upload](https://github.com/GLFzr/dsh-file-upload) ★9 — DSH 拖拽文件转路径插件：Codex 式拖拽，路径自动插入输入框（Drop File to Path for DeepSeek Harness）
 - 🟨 `[不兼容]` [heathhe-dsh-worktree-panel](https://github.com/HeathHe/dsh-worktree-panel) ★9 — Git worktree management panel for the DSH Web GUI — adds a project → worktree → sessions dimension to the side
-- 🟨 `[不兼容]` [jason-skd-dsh-session-fork](https://github.com/Jason-skd/dsh-session-fork) ★9 — Makes the branch the building block of AI conversation management — parallel workflows, continuous and mergeab
+- 🟨 `[不兼容]` [dsh-session-fork](https://github.com/jh76111/dsh-session-fork) ★9 — Makes the branch the building block of AI conversation management — parallel workflows, continuous and mergeab
 - 🟨 `[不兼容]` [kun2-5code-dsh-plugin-template](https://github.com/kun2-5code/dsh-plugin-template) ★9 — A starter template for DeepSeek Harness (dsh) plugins: six plugin shapes, fourteen browser UI surfaces, and de
 - 🟨 `[不兼容]` [liangdabiao-dsh-invest-radar](https://github.com/liangdabiao/dsh-invest-radar) ★9 — dsh-invest-radar · 投资雷达 DeepSeek Harness（dsh）插件：A股投资者的全球产业链资讯看板
 - 🟨 `[不兼容]` [lutrodev-dsh-roleplay](https://github.com/lutrodev/dsh-roleplay) ★9 — Roleplay plugin suite for DeepSeek Harness: character cards, lorebooks, personas, presets, state, and conversa
@@ -8996,7 +8996,7 @@
 - 🟨 `[不兼容]` [rangercd67-dsh-prompt-polish](https://github.com/rangercd67/dsh-prompt-polish) ★0 — Prompt polishing for the DeepSeek Harness web GUI (dsh 0.2.x desktop runtime): concise rewrites, a built-in co
 - 🟨 `[不兼容]` [raven3005672-dsh-plugin-shell-skin](https://github.com/raven3005672/dsh-plugin-shell-skin) ★0 — DSH 浏览器皮肤插件：开场动画、自定义壁纸、面板透明度，设置即时生效
 - 🟨 `[不兼容]` [rdyrd-dsh-session-files](https://github.com/RDYRD/dsh-session-files) ★0 — Sidebar tab listing every file produced by a conversation — deliverables and touched files — with path, size a
-- 🟨 `[不兼容]` [re-itrt-dsh-keyring](https://github.com/re-ITRT/dsh-keyring) ★0 — DeepSeek Harness 密钥保险箱插件：自动捕获与脱敏密钥/凭据，settings 界面管理，支持会话级与全局级存储
+- 🟨 `[不兼容]` [dsh-keyring](https://github.com/MaoZhiqin/dsh-keyring) ★0 — DeepSeek Harness 密钥保险箱插件：自动捕获与脱敏密钥/凭据，settings 界面管理，支持会话级与全局级存储
 - 🟨 `[不兼容]` [rhczz-dsh-plugin-ui-font-family](https://github.com/rhczz/dsh-plugin-ui-font-family) ★0 — 给 DeepSeek Harness 的 Web 界面换字体
 - 🟨 `[不兼容]` [rhl88-dsh-session-delete](https://github.com/rhl88/dsh-session-delete) ★0 — DeepSeek Harness（DSH）插件：在侧边栏会话菜单里加入删除会话（永久移除会话记录与完整历史，补足只能归档的限制）
 - 🟨 `[不兼容]` [ricardoyan-dsh-fs-search-plus](https://github.com/RicardoYan/dsh-fs-search-plus) ★0 — Extend the built-in glob/grep tools: symlink following by default, extra grep flags, and a parallel glob that

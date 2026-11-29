@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-11-28T03:34:17Z",
+ "generated_at": "2026-11-29T02:40:34Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -83058,8 +83058,8 @@
    "desc": "DSH plugin: weather tool + immersive weather theming + FishLogo whale pet (theme/ambient/sound/HUD)"
   },
   {
-   "repo": "ShenpingDD/wooden-fish-dsh",
-   "name": "shenpingdd-wooden-fish-dsh",
+   "repo": "ShenpingDD/dsh-wooden-fish",
+   "name": "dsh-wooden-fish",
    "verdict": "ok",
    "stars": 0,
    "desc": "🪵 电子木鱼桌宠 — A clickable wooden-fish desktop pet for the DeepSeek Harness web GUI"
@@ -91619,8 +91619,8 @@
    "desc": "Git worktree management panel for the DSH Web GUI — adds a project → worktree → sessions dimension to the side"
   },
   {
-   "repo": "Jason-skd/dsh-session-fork",
-   "name": "jason-skd-dsh-session-fork",
+   "repo": "jh76111/dsh-session-fork",
+   "name": "dsh-session-fork",
    "verdict": "incompatible",
    "stars": 9,
    "desc": "Makes the branch the building block of AI conversation management — parallel workflows, continuous and mergeab"
@@ -102420,8 +102420,8 @@
    "desc": "Sidebar tab listing every file produced by a conversation — deliverables and touched files — with path, size a"
   },
   {
-   "repo": "re-ITRT/dsh-keyring",
-   "name": "re-itrt-dsh-keyring",
+   "repo": "MaoZhiqin/dsh-keyring",
+   "name": "dsh-keyring",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "DeepSeek Harness 密钥保险箱插件：自动捕获与脱敏密钥/凭据，settings 界面管理，支持会话级与全局级存储"
@@ -172378,8 +172378,8 @@
    "desc": "Literature search for DeepSeek Harness: PubMed NCBI E-utilities + Google Scholar, unified paper output"
   },
   {
-   "repo": "B-TQ/dsh-wallpaper",
-   "name": "b-tq-dsh-wallpaper",
+   "repo": "The-Bluebu/dsh-wallpaper",
+   "name": "dsh-wallpaper",
    "verdict": "ok",
    "stars": 1,
    "desc": "DSH (DeepSeek Harness) dynamic wallpaper plugin - use your wallpaper as a full-screen dynamic background."
@@ -221987,8 +221987,8 @@
    "desc": "A persistent memory plugin for DeepSeek Harness (DSH) that enables agents to store and recall information acro"
   },
   {
-   "repo": "DK-Zhu/dsh-consult",
-   "name": "dk-zhu-dsh-consult",
+   "repo": "DK-Zhu/mcp-consult",
+   "name": "mcp-consult",
    "verdict": "ok",
    "stars": 0,
    "desc": "Evidence-first multi-model consultation for DeepSeek Harness: 2–5 independently configured models review the s"
@@ -229638,7 +229638,7 @@
    "desc": "—"
   },
   {
-   "repo": "sobermh/tokens_DshWebSearch_code",
+   "repo": "TokensAPI/tokens_DshWebSearch_code",
    "name": "sobermh-tokens-dshwebsearch-code",
    "verdict": "ok",
    "stars": 0,
