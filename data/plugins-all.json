@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-11-29T02:40:34Z",
+ "generated_at": "2026-11-30T03:00:10Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -34198,8 +34198,8 @@
    "desc": "通用 dsh 插件开发 Skill：任何 agent 工具加载即会开发符合 DeepSeek Harness 的 dsh 插件 (Agent-tool-agnostic SKILL.md for developing D"
   },
   {
-   "repo": "re-ITRT/dsh-file-fix",
-   "name": "re-itrt-dsh-file-fix",
+   "repo": "MaoZhiqin/dsh-file-fix",
+   "name": "dsh-file-fix",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "DeepSeek Harness plugin: unified file import - byte-level upload store, file-list context injection, read_atta"
@@ -39959,8 +39959,8 @@
    "desc": "Local long-term memory and user-controlled communication style for DeepSeek Harness Desktop \\| 本地长期记忆与可控交流风格"
   },
   {
-   "repo": "yuluo554/dsh-prompt-polisher",
-   "name": "yuluo554-dsh-prompt-polisher",
+   "repo": "yuluo554/traceproof",
+   "name": "traceproof",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "Composer prompt-polisher button plugin for DeepSeek Harness (dsh): one-click draft rewrite, style presets, dua"

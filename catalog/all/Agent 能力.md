@@ -5026,7 +5026,7 @@
 - 🟨 `[不兼容]` [rand0wn-dsh-wrapped](https://github.com/rand0wn/dsh-wrapped) ★1 — DeepSeek Harness (dsh) plugin: /wrapped generates a shareable SVG summary card for the current session
 - 🟨 `[不兼容]` [raphaelutumn-dsh-mood](https://github.com/Raphaelutumn/dsh-mood) ★1 — A tiny behavioral mood ring for your AI coding agent: a four-state session-header status light (GOOD/CONFUSED/
 - 🟨 `[不兼容]` [rayyeung1989-dsh-plugin-development](https://github.com/RayYeung1989/dsh-plugin-development) ★1 — 通用 dsh 插件开发 Skill：任何 agent 工具加载即会开发符合 DeepSeek Harness 的 dsh 插件 (Agent-tool-agnostic SKILL.md for developing D
-- 🟨 `[不兼容]` [re-itrt-dsh-file-fix](https://github.com/re-ITRT/dsh-file-fix) ★1 — DeepSeek Harness plugin: unified file import - byte-level upload store, file-list context injection, read_atta
+- 🟨 `[不兼容]` [dsh-file-fix](https://github.com/MaoZhiqin/dsh-file-fix) ★1 — DeepSeek Harness plugin: unified file import - byte-level upload store, file-list context injection, read_atta
 - 🟨 `[不兼容]` [relethe-dsh-brief-session-title](https://github.com/Relethe/dsh-brief-session-title) ★1 — DSH session-title plugin: condenses a full sentence into a single word for easier recall.
 - 🟨 `[不兼容]` [rhymer-lcy-dsh-plugin-loud-failure](https://github.com/Rhymer-Lcy/dsh-plugin-loud-failure) ★1 — DeepSeek Harness plugin that turns silent tool failures into loud ones: a tools/post-execute policy that match
 - 🟨 `[不兼容]` [rickt34-dsh-compaction-manager](https://github.com/RickT34/dsh-compaction-manager) ★1 — A DeepSeek Harness plugin that puts context compaction in one panel.
@@ -5869,7 +5869,7 @@
 - 🟨 `[不兼容]` [yucong-28-dsh-skills-plugins](https://github.com/YUCONG-28/dsh-skills-plugins) ★0 — —
 - 🟨 `[不兼容]` [yuhhhong-dsh-model-meta-fill](https://github.com/yuhhhong/dsh-model-meta-fill) ★0 — DeepSeek Harness（DSH）的模型元数据填入插件
 - 🟨 `[不兼容]` [yulianjie-dsh-brain](https://github.com/yulianjie/dsh-brain) ★0 — Local long-term memory and user-controlled communication style for DeepSeek Harness Desktop \| 本地长期记忆与可控交流风格
-- 🟨 `[不兼容]` [yuluo554-dsh-prompt-polisher](https://github.com/yuluo554/dsh-prompt-polisher) ★0 — Composer prompt-polisher button plugin for DeepSeek Harness (dsh): one-click draft rewrite, style presets, dua
+- 🟨 `[不兼容]` [traceproof](https://github.com/yuluo554/traceproof) ★0 — Composer prompt-polisher button plugin for DeepSeek Harness (dsh): one-click draft rewrite, style presets, dua
 - 🟨 `[不兼容]` [yummy4727-dsh-context-branch](https://github.com/yummy4727/dsh-context-branch) ★0 — Context-branching conversation tree plugin for DeepSeek Harness
 - 🟨 `[不兼容]` [yutouaa-dsh-butler](https://github.com/yutouaa/dsh-butler) ★0 — One butler per workspace for DeepSeek Harness: session overview, memory/skill digest, and cross-session dispat
 - 🟨 `[不兼容]` [yuyuyyyyyyyyyyyy-dsh-project-memory](https://github.com/yuyuyyyyyyyyyyyy/dsh-project-memory) ★0 — Host-plane cross-session engineering memory for coding agents on DeepSeek Harness: durable per-project records
