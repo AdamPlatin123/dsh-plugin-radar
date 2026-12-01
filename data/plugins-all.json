@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-11-30T03:00:10Z",
+ "generated_at": "2026-12-01T10:13:47Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -30117,11 +30117,11 @@
    "desc": "dsh plugin: flexible model switch for sub‑agent & plan execution"
   },
   {
-   "repo": "morlay/dsh-plugin",
-   "name": "dsh-plugin",
+   "repo": "morlay/zephyr",
+   "name": "zephyr",
    "verdict": "incompatible",
    "stars": 11,
-   "desc": "wip 〔PR〕"
+   "desc": "wip"
   },
   {
    "repo": "nickkkkkk123123/dsh-whale-girl",
@@ -42164,8 +42164,8 @@
    "desc": "Unofficial community mobile client for the DeepSeek Harness Web UI."
   },
   {
-   "repo": "YanKaFei/art-aesthetic-vault",
-   "name": "yankafei-art-aesthetic-vault",
+   "repo": "YanKaFei/art-aesthetic-vault-2.0",
+   "name": "art-aesthetic-vault-2.0",
    "verdict": "pending",
    "stars": 22,
    "desc": "A visual style library that turns art movements, drawing styles, film looks and camera recipes into composable"
@@ -90555,8 +90555,8 @@
    "desc": "Generative UI for DeepSeek Harness — the agent writes TSX and the web UI compiles every frame as it streams, s"
   },
   {
-   "repo": "ChisaAlter/WhaleIsle",
-   "name": "WhaleIsle",
+   "repo": "ChisaAlter/Wisle",
+   "name": "Wisle",
    "verdict": "incompatible",
    "stars": 207,
    "desc": "鲸屿 Whale Isle · DeepSeek Harness 开源社区桌面版：AI 对话、终端与 Git、鲸桥 API/订阅接入、主题壁纸、鲸鱼娘桌宠、用量统计与手机远程连接"
@@ -176046,7 +176046,7 @@
    "desc": "DeepSeek 深度调校的沉浸式角色扮演 Agent 预设（dsh）——零工具纯对话、酒馆式演出格式、文件记忆库"
   },
   {
-   "repo": "1475505/dsh-plugin-miliastra-toolbox",
+   "repo": "duduk233/dsh-plugin-miliastra-toolbox",
    "name": "dsh-plugin-miliastra-toolbox",
    "verdict": "pending",
    "stars": 35,
