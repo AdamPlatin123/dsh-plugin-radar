@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-01T10:13:47Z",
+ "generated_at": "2026-12-05T03:07:41Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -90471,8 +90471,8 @@
    "desc": "Agent-native trading terminal built on DeepSeek Harness"
   },
   {
-   "repo": "JimLiu/open-artifact",
-   "name": "jimliu-open-artifact",
+   "repo": "openartifactsai/open-artifacts",
+   "name": "open-artifacts",
    "verdict": "incompatible",
    "stars": 352,
    "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sli〔📦〕"
@@ -141774,8 +141774,8 @@
    "desc": "UX enhancements and quality-of-life plugins that make DeepSeek Harness easier to handle."
   },
   {
-   "repo": "KouzakiUmi/dsh-antigravity-acp",
-   "name": "kouzakiumi-dsh-antigravity-acp",
+   "repo": "KouzakiUmi/dsh-google-one",
+   "name": "dsh-google-one",
    "verdict": "incompatible",
    "stars": 22,
    "desc": "DeepSeek Harness host bundle: official Antigravity ACP (Gemini) as a primary model, DSH-owned tools"
