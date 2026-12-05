@@ -7281,7 +7281,7 @@
 - 🟨 `[不兼容]` [dsh-ego-browser](https://github.com/omdsh-dev/dsh-ego-browser) ★563 — DSH（DeepSeek Harness）插件：把 ego-lite 浏览器（给 AI Agent 用的 Chromium）接入 HARNESS——13 个结构化 ego_* 工具（文本语义快照、语义定位点击、表单填充、
 - 🟨 `[不兼容]` [modelstudioai-cli](https://github.com/modelstudioai/cli) ★372 — Official Model Studio CLI（阿里云百炼 CLI）built for AI Agent frameworks, exposing models, search, multimodal, and wo
 - 🟨 `[不兼容]` [zhu1090093659-dsh-trading](https://github.com/zhu1090093659/dsh-trading) ★372 — Agent-native trading terminal built on DeepSeek Harness
-- 🟨 `[不兼容]` [jimliu-open-artifact](https://github.com/JimLiu/open-artifact) ★352 — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sli〔📦〕
+- 🟨 `[不兼容]` [open-artifacts](https://github.com/openartifactsai/open-artifacts) ★352 — Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export sli〔📦〕
 - 🟨 `[不兼容]` [shengsheng90-dsh-taskboard](https://github.com/shengsheng90/DSH-taskboard) ★329 — Native local Taskboard plugin for DeepSeek Harness
 - 🟨 `[不兼容]` [oh-dsh](https://github.com/hust-open-atom-club/oh-dsh) ★325 — 一套 DSH runtime，Desktop、Web 与 TUI 三种开发体验
 - 🟨 `[不兼容]` [ayuilos-miffan](https://github.com/Ayuilos/Miffan) ★316 — Fork of RikkaHub，Android AI 客户端
