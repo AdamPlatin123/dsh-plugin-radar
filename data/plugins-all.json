@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-05T03:07:41Z",
+ "generated_at": "2026-12-06T02:48:21Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -236624,8 +236624,8 @@
    "desc": "—"
   },
   {
-   "repo": "godchen520/dsh-web-search-bing",
-   "name": "godchen520-dsh-web-search-bing",
+   "repo": "ChenXY-dev/dsh-web-search-bing",
+   "name": "dsh-web-search-bing",
    "verdict": "incompatible",
    "stars": 2,
    "desc": "Free Bing-backed web search provider for DeepSeek Harness (DSH)"
