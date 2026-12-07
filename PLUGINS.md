@@ -225,6 +225,7 @@
 | dsh-study-mode | [waspqj/dsh-study-mode](https://github.com/waspqj/dsh-study-mode) | 学习模式 agent 预设 + 侧边栏知识库面板：回答按 主题库 → 全局主题 → 模型知识 → 网络 四级检索，命中标出处、查不到标未验证；面板按出处文件分组、卡片互链，支持归档/核实/AI 校验补充（npm：`dsh-study-mode`）。 npm `dsh-study-mode` 0.3.24 | 待测 |
 | dsh-better-left-sidebar | [exoticknight/dsh-better-left-sidebar](https://github.com/exoticknight/dsh-better-left-sidebar) | 更清爽、更合理的 DeepSeek Harness 左边栏，支持插件自定义多个小组件。 | 待测 |
 | dsh-plugin-upgrader | [zuwenyin/dsh-plugin-upgrader](https://github.com/zuwenyin/dsh-plugin-upgrader) | 插件页「版本」标签：换版本走原位替换（只临时摘掉 manifest 里的那条依赖再装回，bundle 全程不卸载、启用状态不用恢复），升级时显示阶段、pnpm 原始日志、已用时并可取消，列出全部已发布版本并一键回滚，每个版本号都指向真实 release 页，镜像落后上游时标出缺口，安装源可选且写进 profile；五条 HTTP 路由仅接受回环访问 | 待测 |
+| dsh-session-search | [lmx494/dsh-session-search](https://github.com/lmx494/dsh-session-search) | DeepSeek Harness 跨会话正文搜索：对所有会话日志做字面子串匹配（含中文单字），命中以会话标题+角色+上下文片段呈现，一点击即跳转并高亮定位。 ⭐1 · `dsh plugin add @lmxzsa/dsh-session-search` | 待测 |
 | memory-lattice | [Lumivox-wiz/memory-lattice](https://github.com/Lumivox-wiz/memory-lattice) | 会遗忘的记忆插件：短期记忆 48h 自动过期，长期记忆按 SM-2 艾宾浩斯曲线复习，久不用的沉进沉睡区（可唤醒）而不是无限撑爆上下文；长期写入停在审核中心等用户逐条批准，Agent 无法自行批准；运行时零第三方依赖；npm `memory-lattice`@0.2.10 | 待测 |
 | @youdotcom-oss/dsh-plugin | [youdotcom-oss/agent-skills](https://github.com/youdotcom-oss/agent-skills) | You.com 联网：把 DSH 原生 web_search 接到 You.com（无 key 时走免费匿名搜索），注册 web_fetch 提供方，并挂载 You.com 研究/金融/发现/docs 四个 MCP 服务器；monorepo，插件在 `packages/dsh-plugin` | 待测 |
 ## 🧰 插件集
