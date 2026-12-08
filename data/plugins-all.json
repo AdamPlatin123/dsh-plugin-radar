@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-06T02:48:21Z",
+ "generated_at": "2026-12-08T07:20:22Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -1641,7 +1641,7 @@
    "desc": "Agent-agnostic workflow skill for maintaining Obsidian knowledge bases"
   },
   {
-   "repo": "william-jin-cmu/dsh-evolve",
+   "repo": "williamjinq/dsh-evolve",
    "name": "dsh-evolve",
    "verdict": "pending",
    "stars": 13,
@@ -9691,8 +9691,8 @@
    "desc": "A DeepSeek Harness plugin bundle: the specialist roster, team plane, workmates, memory, verification, and a na"
   },
   {
-   "repo": "having5548/dsh-backup",
-   "name": "having5548-dsh-backup",
+   "repo": "CeruleanCode/dsh-backup",
+   "name": "dsh-backup",
    "verdict": "ok",
    "stars": 1,
    "desc": "Backup & restore plugin for DeepSeek Harness: workspace, full conversations (byte-exact), attachments, setting"
@@ -29788,8 +29788,8 @@
    "desc": "DSH工作区内跨会话记忆插件"
   },
   {
-   "repo": "Yunado/dsh-qwen38-local-qol",
-   "name": "yunado-dsh-qwen38-local-qol",
+   "repo": "Yunado/dsh-qwen-local-qol",
+   "name": "dsh-qwen-local-qol",
    "verdict": "incompatible",
    "stars": 26,
    "desc": "DeepSeek Harness QoL plugin for the local Qwen3.8 line (27B/Flash-Next): per-request thinking budgets, a compa"
@@ -40617,7 +40617,7 @@
    "desc": "浏览、搜索、安装并管理 DSH 皮肤"
   },
   {
-   "repo": "huiliyi37/dsh-tianshu-tui",
+   "repo": "Primordial-Order/dsh-tianshu-tui",
    "name": "dsh-tianshu-tui",
    "verdict": "pending",
    "stars": 316,
@@ -41989,7 +41989,7 @@
    "desc": "在 DSH 侧栏加一个「开启生图模式」入口：点击 → 炫酷跳转至生图模式"
   },
   {
-   "repo": "william-jin-cmu/dsh-stickers",
+   "repo": "williamjinq/dsh-stickers",
    "name": "dsh-stickers",
    "verdict": "pending",
    "stars": 25,
@@ -46084,8 +46084,8 @@
    "desc": "DSH Web 的定时发送插件：在输入框右侧提供「定时发送」按钮与配置面板，支持智能时段、自定义日期时间、多个定时任务，并通过 localStorage 持久化任务，刷新页面后自动恢复"
   },
   {
-   "repo": "b8yg7vjstj-ctrl/dsh-llamacpp-bridge",
-   "name": "b8yg7vjstj-ctrl-dsh-llamacpp-bridge",
+   "repo": "EastNexus-Dev/dsh-llamacpp-bridge",
+   "name": "dsh-llamacpp-bridge",
    "verdict": "ok",
    "stars": 4,
    "desc": "DeepSeek Harness plugin: local llama.cpp (llama-server) as a first-class model provider — process/router manag"
@@ -100068,8 +100068,8 @@
    "desc": "DSH（DeepSeek Harness）插件发现工具：自动在 GitHub 与 npm 上检索社区插件，给出每个插件的 npm 包名与 GitHub 仓库地址，并内置一份可安装的推荐清单"
   },
   {
-   "repo": "having5548/dsh-downloader",
-   "name": "having5548-dsh-downloader",
+   "repo": "CeruleanCode/dsh-downloader",
+   "name": "dsh-downloader",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "DeepSeek Harness 下载代理插件：模型下载境外文件时自动走插件自带的代理内核（订阅自包含，不依赖本机 Clash），境内直连，带 sha256 / 大小上限 / 停滞检测与「设置 -> 下载代理」管理面板"
@@ -105661,11 +105661,11 @@
    "desc": "一个基于DeepSeek-Harness的视频创作工作台"
   },
   {
-   "repo": "william-jin-cmu/dsh-vision",
-   "name": "william-jin-cmu-dsh-vision",
+   "repo": "williamjinq/dsh-vision",
+   "name": "dsh-vision",
    "verdict": "ok",
    "stars": 31,
-   "desc": "dsh 插件：给纯文本 DeepSeek 加视觉——view_image 工具桥接任意 OpenAI 兼容 VLM（默认智谱免费档，实测 4 厂商 10 模型）"
+   "desc": "dsh 插件：给纯文本 DeepSeek 加视觉——view_image 工具桥接任意 OpenAI 兼容 VLM（默认智谱免费档，实测 4 厂商 10 模型） 〔PR〕"
   },
   {
    "repo": "YOYOLnFu/dsh-bili-pond",
@@ -184873,11 +184873,11 @@
    "desc": "番茄小说陪读吐槽插件：抓正文（自动破解字体反爬）+ 剧情整理 + 毒舌点评，让 DSH 里的鱼陪你追书"
   },
   {
-   "repo": "william-jin-cmu/dsh-artifact",
-   "name": "william-jin-cmu-dsh-artifact",
+   "repo": "williamjinq/dsh-artifact",
+   "name": "dsh-artifact",
    "verdict": "ok",
    "stars": 0,
-   "desc": "dsh 插件：文件交付协议——send_artifact 工具经 tool/result meta 携带结构化描述子，任意客户端可渲染"
+   "desc": "dsh 插件：文件交付协议——send_artifact 工具经 tool/result meta 携带结构化描述子，任意客户端可渲染 〔PR〕"
   },
   {
    "repo": "WilliamWang6586/dsh-jlu-baixiaosheng",
@@ -199909,8 +199909,8 @@
    "desc": "给一家公司用的「需求&任务工作空间」：一个常驻的 DSH 插件，把看板 + 角色 agent + 内部市场装进 DSH Web 的同一个页面里"
   },
   {
-   "repo": "godchen520/dsh-web-remote",
-   "name": "godchen520-dsh-web-remote",
+   "repo": "ChenXY-dev/dsh-palm-plugin",
+   "name": "dsh-palm-plugin",
    "verdict": "incompatible",
    "stars": 23,
    "desc": "DSH 手机/外网远程访问插件：免配置公网隧道 + 局域网 HTTPS 直连 + 自定义公网链接/端口 + 微信机器人"
@@ -233670,7 +233670,7 @@
    "desc": "Multi-model council for DeepSeek Harness: independent answers, anonymous peer reviews, and an inspectable fina"
   },
   {
-   "repo": "william-jin-cmu/cetus",
+   "repo": "williamjinq/cetus",
    "name": "cetus",
    "verdict": "incompatible",
    "stars": 152,
