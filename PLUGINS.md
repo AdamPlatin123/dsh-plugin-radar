@@ -300,6 +300,8 @@
 | 插件 | 仓库 | 说明 | 运行级 |
 |---|---|---|---|
 | dsh-fund-research | [PerryLink/dsh-fund-research](https://github.com/PerryLink/dsh-fund-research) | 中国公募基金确定性研究：天天基金/东方财富公开数据采集（pingzhongdata JS 块、F10 持仓与经理页、个股估值 + push2delay 兜底主机），业绩拆解/持仓穿透/风格归因/经理画像纯函数计算，版本化 Markdown 报告附每个关键数字可回溯到 sha256 源快照的附录；npm dsh-fund-research 已发布；仅供研究，不构成投资建议 | 待测 |
+| dsh-paper-workbench | [qianxi-00/dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) | 零依赖 DSH 科研论文工作台：常驻毫秒级 PDF 双语对照、1–100 并发持久翻译、120k 深度精讲、规则+AI 自动分类管理、全局暗黑主题、可配置提示词/术语表、多源学术/知网检索、双语 PDF 与 Obsidian 同步。 npm `dsh-paper-workbench@2.1.0`，dsh.bundle，MIT，本地优先 | 待测 |
+
 ## 🚢 发行版
 
 完整替代/重发行形态（非 drop-in 插件，从源码运行）：
