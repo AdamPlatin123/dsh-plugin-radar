@@ -294,6 +294,7 @@
 | dsh-plugin-kit | [PerryLink/dsh-plugin-kit](https://github.com/PerryLink/dsh-plugin-kit) | 插件编写工具包：共享 Provider 接缝、bundle 骨架与 dsh 插件家族通用约定（零运行时依赖），npm `@perrylink/dsh-plugin-kit`；定位是插件生态的基础设施而非运行时行为插件 | 待测 |
 | dsh-plugin-doctor | [PerryLink/dsh-plugin-doctor](https://github.com/PerryLink/dsh-plugin-doctor) | 插件「完整性 + 运行流畅」一体检测器：零依赖（Node ≥22），一次运行覆盖包结构静态检查（R）→ cordis 契约扫描（K）→ 动态沙箱冒烟（D）→ 生态集合站清单校验（CC）四层；npm `@perrylink/dsh-plugin-doctor` | 待测 |
 | dsh-plugin-index | [ymck-x/dsh-plugin-index](https://github.com/ymck-x/dsh-plugin-index) | DSH 内的插件索引：收录 1 万余个按 package.json 里 dsh.bundle 声明校验过的插件（不按星数判定），支持一键安装，另有配套网站 | 待测 |
+| dsh-apis | [pscly/dsh-api](https://github.com/pscly/dsh-api) | AI 网关：一次站点登录就把任意 OpenAI 兼容中转站接成 DSH 的原生模型入口——自动签发可用令牌（New API v1.0.0 起列表是掩码的，明文单独取）、按站点 `/api/pricing` 同步模型单价与上下文窗口，额度/用量/充值/诊断同屏；npm `dsh-apis`@0.2.5 | 待测 |
 
 ## 📚 学习研究
 
