@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-11T11:12:34Z",
+ "generated_at": "2026-12-12T11:32:54Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -12463,8 +12463,8 @@
    "desc": "Dify agent and knowledge-base capability for the DeepSeek Harness"
   },
   {
-   "repo": "stairclimber/dsh-english-prompt",
-   "name": "stairclimber-dsh-english-prompt",
+   "repo": "voidenso/dsh-english-prompt",
+   "name": "dsh-english-prompt",
    "verdict": "ok",
    "stars": 1,
    "desc": "DeepSeek Harness plugin: translates prompts into English with your own model and keeps answers in your languag"
@@ -12736,6 +12736,13 @@
    "desc": "academic-paper-completion 旨在补全你将要发表的文章中除了理论计算数值分析的其余部分,减少或消除ai引用幻觉"
   },
   {
+   "repo": "tongsh6/agent-worker-mcp",
+   "name": "agent-worker-mcp",
+   "verdict": "ok",
+   "stars": 1,
+   "desc": "—"
+  },
+  {
    "repo": "tony113/dsh-memory-atlas",
    "name": "tony113-dsh-memory-atlas",
    "verdict": "pending",
@@ -12897,8 +12904,8 @@
    "desc": "A recycle bin for DSH session deletion: deleting a session moves it to a bin where it can be restored, and spa"
   },
   {
-   "repo": "veritaswiki/skill-evolution",
-   "name": "veritaswiki-skill-evolution",
+   "repo": "veritaswiki/dsh-evolution",
+   "name": "dsh-evolution",
    "verdict": "ok",
    "stars": 1,
    "desc": "Closed-loop skill self-evolution engine for AI coding agents: post-turn review, Chinese briefing & mandatory d"
@@ -14367,8 +14374,8 @@
    "desc": "Inline DSH balance/session usage readout: session cost, duration, remaining balance, peak/off-peak, between to"
   },
   {
-   "repo": "349840432m-dev/dsh-session-dashboard",
-   "name": "349840432m-dev-dsh-session-dashboard",
+   "repo": "Dylanslin/dsh-session-dashboard",
+   "name": "dsh-session-dashboard",
    "verdict": "ok",
    "stars": 0,
    "desc": "DeepSeek Harness plugin: a local, read-only session dashboard — all-session overview plus a per-conversation t"
@@ -22375,8 +22382,8 @@
    "desc": "TokenEconomizer for DeepSeek Harness — turn-based output tiering, tool-result dedup, KV-cache-safe prompt slot"
   },
   {
-   "repo": "nonenameless/dsh-hybrid-memory",
-   "name": "nonenameless-dsh-hybrid-memory",
+   "repo": "Jasper-Alaric/dsh-hybrid-memory",
+   "name": "dsh-hybrid-memory",
    "verdict": "ok",
    "stars": 0,
    "desc": "deepseek harness 的记忆和人物属性"
@@ -26064,15 +26071,15 @@
    "desc": "DeepSeek Harness 技能运维插件：自动发现、审计、去重和优化技能，构建安全可控的维护闭环"
   },
   {
-   "repo": "william-jin-cmu/dsh-global-launcher",
-   "name": "william-jin-cmu-dsh-global-launcher",
+   "repo": "williamjinq/dsh-global-launcher",
+   "name": "dsh-global-launcher",
    "verdict": "pending",
    "stars": 0,
    "desc": "A global hotkey that opens a small prompt bar from anywhere on your Mac and starts a DeepSeek Harness session"
   },
   {
-   "repo": "william-jin-cmu/dsh-screen",
-   "name": "william-jin-cmu-dsh-screen",
+   "repo": "williamjinq/dsh-screen",
+   "name": "dsh-screen",
    "verdict": "ok",
    "stars": 0,
    "desc": "Lets a DeepSeek Harness agent see what is on your screen right now, and (opt-in) remember what you looked at s"
@@ -32441,8 +32448,8 @@
    "desc": "为 DeepSeek Harness Web 的会话菜单增加带二次确认的永久删除功能"
   },
   {
-   "repo": "Stijnus/dsh-prompt-optimizer",
-   "name": "stijnus-dsh-prompt-optimizer",
+   "repo": "Stijnus/dsh-prompt-rewrite",
+   "name": "dsh-prompt-rewrite",
    "verdict": "incompatible",
    "stars": 2,
    "desc": "Prompt rewriting for DeepSeek Harness: preview, apply, and undo composer rewrites in three styles"
@@ -34681,8 +34688,8 @@
    "desc": "DeepSeek Harness whale-maid persona and automatic near-limit session continuation"
   },
   {
-   "repo": "xiaobaga281/dsh-rea",
-   "name": "xiaobaga281-dsh-rea",
+   "repo": "xiaobaga281/dsh-rea-restore",
+   "name": "dsh-rea-restore",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "逆向分析 · DSH 插件：把 REA 的 207 个逆向工具延迟加载进 Agent 工具表，自带运行时解包、环境侧栏与 Ghidra/JADX/Apktool 一键准备"
@@ -38307,8 +38314,8 @@
    "desc": "Maintained fork of EternalNight996/dsh-memory-eternal: local Markdown memory vault for DeepSeek Harness, with"
   },
   {
-   "repo": "Preference-cmd/dsh-antigravity",
-   "name": "preference-cmd-dsh-antigravity",
+   "repo": "Pref2rence/dsh-antigravity",
+   "name": "dsh-antigravity",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "Antigravity (agy) subagent backend for DeepSeek Harness: delegate over ACP, with an account and quota panel"
@@ -80083,8 +80090,8 @@
    "desc": "Pointer-anchored wheel zoom and drag-to-pan for images in the DeepSeek Harness right sidebar"
   },
   {
-   "repo": "mznxbcvsdc/dsh-shot-send",
-   "name": "mznxbcvsdc-dsh-shot-send",
+   "repo": "mznxbcvsdc/dsh-quick-screenshot",
+   "name": "dsh-quick-screenshot",
    "verdict": "pending",
    "stars": 0,
    "desc": "DeepSeek Harness (DSH) 桌面端截图提问：框选屏幕任意区域，图片直接落进当前会话输入框，全程内存完成不产生本地文件"
@@ -83709,15 +83716,15 @@
    "desc": "dsh-docker 是 DeepSeek Harness Web 的 Docker 管理面板插件：支持本机 CLI 与 SSH 远端多目标一键切换，统一管理 Docker MCP（部署/移除/搜索官方 Catalog/"
   },
   {
-   "repo": "SonettoGu14/dsh-mcp-status",
-   "name": "sonettogu14-dsh-mcp-status",
+   "repo": "GakkiLov3/dsh-mcp-status",
+   "name": "dsh-mcp-status",
    "verdict": "ok",
    "stars": 0,
    "desc": "MCP server panel for the DeepSeek Harness Web GUI: sidebar list of every MCP server with live connection state"
   },
   {
-   "repo": "SonettoGu14/dsh-session-smart-rename",
-   "name": "sonettogu14-dsh-session-smart-rename",
+   "repo": "GakkiLov3/dsh-session-smart-rename",
+   "name": "dsh-session-smart-rename",
    "verdict": "ok",
    "stars": 0,
    "desc": "DSH Web GUI plugin: a sidebar \"Smart rename\" action reads the session conversation, asks its own model for a c"
@@ -99599,8 +99606,8 @@
    "desc": "DSH 本地隐私网关：对话发给模型前脱敏个人信息，原文只在本机界面还原显示，并可生成 CSV/XLSX 脱敏副本"
   },
   {
-   "repo": "explorer-exe-bilibili/Plugin-shot",
-   "name": "explorer-exe-bilibili-plugin-shot",
+   "repo": "explorer-exe-bilibili/PlugFoundry",
+   "name": "PlugFoundry",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "万物皆插件的截图工具：Windows 即用，Linux X11/Wayland 已验证（单显示器）"
@@ -101496,8 +101503,8 @@
    "desc": "DSH skill quick-picker and manager: one-click quick-pick (categories/search/context recommendations) + managem"
   },
   {
-   "repo": "luorenyu/dsh-deepsearch",
-   "name": "luorenyu-dsh-deepsearch",
+   "repo": "luorenyu/dsh-supertools",
+   "name": "dsh-supertools",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "Local-first conversation full-text search for DeepSeek Harness"
@@ -112388,8 +112395,8 @@
    "desc": "DeepSeek Harness ??:????? + ???????,???????,??????????? KARDS?"
   },
   {
-   "repo": "ACAneSe1/dsh-work-guard",
-   "name": "acanese1-dsh-work-guard",
+   "repo": "Ch1nSe1/dsh-work-guard",
+   "name": "dsh-work-guard",
    "verdict": "ok",
    "stars": 1,
    "desc": "—"
@@ -117323,8 +117330,8 @@
    "desc": "一款用于DSH的插件，可以直接使用DSH搜索并下载图片"
   },
   {
-   "repo": "TwinsEarth/dsh-fang",
-   "name": "twinsearth-dsh-fang",
+   "repo": "TwinsEarth/fang-dsh-plugin",
+   "name": "fang-dsh-plugin",
    "verdict": "ok",
    "stars": 1,
    "desc": "dsh-Fang：通过让dsh-Web（瓮城）做为DeepSeekHarness（主城）的隔离区&审核区，保护DSH不再崩溃&无需频繁重启"
@@ -125800,8 +125807,8 @@
    "desc": "—"
   },
   {
-   "repo": "LANHJUN/dsh-liang-time",
-   "name": "lanhjun-dsh-liang-time",
+   "repo": "LANHJUN/DSH-Peak-Trough-Visual-Plugin",
+   "name": "DSH-Peak-Trough-Visual-Plugin",
    "verdict": "ok",
    "stars": 0,
    "desc": "DSH 标题栏插件：北京时间高峰/低谷胶囊（22px，自动跟随国务院节假日与调休上班日）"
@@ -128425,8 +128432,8 @@
    "desc": "Korean (ko) language pack for DeepSeek Harness — 68 dictionaries / 3,019 strings, scoped Pretendard typography"
   },
   {
-   "repo": "nonenameless/dsh-a2a",
-   "name": "nonenameless-dsh-a2a",
+   "repo": "Jasper-Alaric/dsh-a2a",
+   "name": "dsh-a2a",
    "verdict": "ok",
    "stars": 0,
    "desc": "为deepseek harness的A2A插件，实现dsh和openclaw及hermes的多方a2a互通和工具调用等功能"
@@ -156607,13 +156614,6 @@
    "desc": "Chime and a taskbar overlay badge when a DeepSeek Harness turn finishes or waits for your answer (Windows desk"
   },
   {
-   "repo": "tongsh6/dsh-mcp-worker",
-   "name": "tongsh6-dsh-mcp-worker",
-   "verdict": "ok",
-   "stars": 1,
-   "desc": "—"
-  },
-  {
    "repo": "true4dministrator/dsh-desktop",
    "name": "true4dministrator-dsh-desktop",
    "verdict": "ok",
@@ -176753,8 +176753,8 @@
    "desc": "DeepSeek Harness 通用只读文件预览插件，支持图片、PDF、CSV、Markdown、JSON、YAML、源码及大文件"
   },
   {
-   "repo": "LittleChenLiya/dsh-superagent",
-   "name": "littlechenliya-dsh-superagent",
+   "repo": "LittleChenLiya/teamlead",
+   "name": "teamlead",
    "verdict": "pending",
    "stars": 5,
    "desc": "Long-running autonomous execution plugin for DeepSeek Harness: one goal, model-planned parallel subtasks, one"
@@ -184411,8 +184411,8 @@
    "desc": "DeepSeek Harness 插件：导出 DeepSeek 开放平台消费记录，按 Paid / 赠金拆分，输出 CSV 与 Excel 明细"
   },
   {
-   "repo": "TiaYahng/dsh-plugins",
-   "name": "tiayahng-dsh-plugins",
+   "repo": "TaiYiang/dsh-plugins",
+   "name": "dsh-plugins",
    "verdict": "pending",
    "stars": 0,
    "desc": "DSH Desktop 自制插件：综合平台（用量统计 / 归档 / 记忆 / FreeModel 四页）"
@@ -185251,8 +185251,8 @@
    "desc": "dsh插件：本地md文档管理"
   },
   {
-   "repo": "xiaobaga281/dsh-session-manager",
-   "name": "xiaobaga281-dsh-session-manager",
+   "repo": "xiaobaga281/dsh-archive-sessions",
+   "name": "dsh-archive-sessions",
    "verdict": "ok",
    "stars": 0,
    "desc": "会话管理 · DSH 设置页插件：搜索已归档会话、查看占用体积，多选恢复或永久删除（含残留清理与延迟删除重试）"
@@ -194715,8 +194715,8 @@
    "desc": "鲸鲸：住在 DeepSeek Harness 里的一整个她"
   },
   {
-   "repo": "xiaobaga281/dsh-token-spend",
-   "name": "xiaobaga281-dsh-token-spend",
+   "repo": "xiaobaga281/dsh-spend-ledger",
+   "name": "dsh-spend-ledger",
    "verdict": "ok",
    "stars": 1,
    "desc": "花费 · DSH 设置页插件：按全部 token（输入 + 缓存读 + 缓存写 + 输出）统计用量，按消息 ID 去重，日账本保留已删除会话的花费"
@@ -208603,8 +208603,8 @@
    "desc": "旁边记（AsideNote）：给 DeepSeek Harness 增加一个随手便笺"
   },
   {
-   "repo": "regrevia/dsh-lite-memory",
-   "name": "regrevia-dsh-lite-memory",
+   "repo": "regrevia/lite-memory",
+   "name": "lite-memory",
    "verdict": "ok",
    "stars": 4,
    "desc": "Zero resident memory for the DeepSeek Harness: reads only on a hit, costs nothing when nothing matches."
@@ -228770,8 +228770,8 @@
    "desc": "—"
   },
   {
-   "repo": "RegeneratusLabs/dsh-minicpm-cook",
-   "name": "regeneratuslabs-dsh-minicpm-cook",
+   "repo": "RegeneratusLabs/minicpm-cook",
+   "name": "minicpm-cook",
    "verdict": "ok",
    "stars": 0,
    "desc": "A cookbook for OpenBMB MiniCPM models: choose, fine-tune, serve and publish, with licences and version floors"
@@ -231248,8 +231248,8 @@
    "desc": "DeepSeek Harness plugin: size every tool result to the active model's context window, so local and small model"
   },
   {
-   "repo": "william-jin-cmu/dsh-native-runtimes",
-   "name": "william-jin-cmu-dsh-native-runtimes",
+   "repo": "williamjinq/dsh-native-runtimes",
+   "name": "dsh-native-runtimes",
    "verdict": "ok",
    "stars": 0,
    "desc": "Native Third-party Runtimes: let a DeepSeek Harness agent hand work to the Claude Code, Codex and ACP agents a"
@@ -231395,8 +231395,8 @@
    "desc": "DSH 插件：自动同步 opencode-go 模型清单到 pi-ai catalog，按官方文档精确标记协议（anthropic-messages / openai-completions / openai-respo"
   },
   {
-   "repo": "wsnmm3/dsh-session-keeper",
-   "name": "wsnmm3-dsh-session-keeper",
+   "repo": "WYGHS6/dsh-session-keeper",
+   "name": "dsh-session-keeper",
    "verdict": "pending",
    "stars": 0,
    "desc": "会话管理 for DeepSeek Harness: workspace-scoped category trees, drag reordering, pinning, an archive section and a"
@@ -234783,8 +234783,8 @@
    "desc": "Desktop computer use for DeepSeek Harness: macOS app listing, accessibility-tree window capture, screenshots,"
   },
   {
-   "repo": "Harm0ny-AI/DSH-Video2Agent",
-   "name": "harm0ny-ai-dsh-video2agent",
+   "repo": "Harm0ny-AI/Video2Agent",
+   "name": "Video2Agent",
    "verdict": "incompatible",
    "stars": 7,
    "desc": "Video search and understanding for DSH"
@@ -240474,8 +240474,8 @@
    "desc": "把 git 提交, tag, push 与建仓库的工作流规范从 AGENTS.md 搬进 /commit, /commit-fast, /tag, /push, /repo-create 命令: 命令触发时自动附带仓库状"
   },
   {
-   "repo": "AzureKyrielight/dsh-mingyuanhu",
-   "name": "azurekyrielight-dsh-mingyuanhu",
+   "repo": "LzuMxn/dsh-mingyuanhu",
+   "name": "dsh-mingyuanhu",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "Sichuan University campus services for DeepSeek Harness: account sign-in, grades, timetables and electricity b"
