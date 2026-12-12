@@ -5756,7 +5756,7 @@
 - 🟩 `[可用]` [mysterycode-liwen-dsh-credential-vault](https://github.com/mysterycode-liwen/dsh-credential-vault) ★0 — Credential vault sidebar panel for DeepSeek Harness: accounts, passwords and API keys, with an access lock and
 - 🟩 `[可用]` [mystic7c-dsh-superagent-panel](https://github.com/mystic7c/dsh-superagent-panel) ★0 — DSH（DeepSeek Harness）的「超级智能体」管理面板：群消息 → 评估接单 → worker → 闸门 → MR → 合并 → UAT → 验收
 - 🟩 `[可用]` [myx-0211-dsh-sidebar-image-zoom](https://github.com/MYX-0211/dsh-sidebar-image-zoom) ★0 — Pointer-anchored wheel zoom and drag-to-pan for images in the DeepSeek Harness right sidebar
-- ⬜ `[待定]` [mznxbcvsdc-dsh-shot-send](https://github.com/mznxbcvsdc/dsh-shot-send) ★0 — DeepSeek Harness (DSH) 桌面端截图提问：框选屏幕任意区域，图片直接落进当前会话输入框，全程内存完成不产生本地文件
+- ⬜ `[待定]` [dsh-quick-screenshot](https://github.com/mznxbcvsdc/dsh-quick-screenshot) ★0 — DeepSeek Harness (DSH) 桌面端截图提问：框选屏幕任意区域，图片直接落进当前会话输入框，全程内存完成不产生本地文件
 - 🟩 `[可用]` [mzys521-dsh-slothy-model-picker](https://github.com/Mzys521/dsh-slothy-model-picker) ★0 — Slothy-style model picker for the DeepSeek Harness Web GUI: provider-grouped model list + reasoning-effort sli
 - 🟩 `[可用]` [n0pe-sled-skill-mcp-manager](https://github.com/n0pe-sled/skill-mcp-manager) ★0 — dsh plugin: manage dsh skills and MCP servers from Settings > Skills & MCP, hot-reloaded without restarting th
 - 🟩 `[可用]` [n3kok0-dsh-acrylic](https://github.com/N3kOk0/dsh-acrylic) ★0 — Deepseek Harness Windows 10 Theme
@@ -6290,8 +6290,8 @@
 - 🟩 `[可用]` [solitudeks-agent-coop](https://github.com/Solitudeks/agent-coop) ★0 — 硅姬后援团（@local/agent-coop）：DeepSeek Harness 本机 Agent 运行状态面板 — local Agent runtime status panel for DSH
 - 🟩 `[可用]` [sologuy-dsh-llm-bailian-kimi](https://github.com/sologuy/dsh-llm-bailian-kimi) ★0 — Bailian (DashScope) Kimi LLM adapter plugin for DeepSeek Harness — kimi-k3 with image input, thinking and tool
 - 🟩 `[可用]` [somebdly-dsh-docker](https://github.com/somebdly/dsh-docker) ★0 — dsh-docker 是 DeepSeek Harness Web 的 Docker 管理面板插件：支持本机 CLI 与 SSH 远端多目标一键切换，统一管理 Docker MCP（部署/移除/搜索官方 Catalog/
-- 🟩 `[可用]` [sonettogu14-dsh-mcp-status](https://github.com/SonettoGu14/dsh-mcp-status) ★0 — MCP server panel for the DeepSeek Harness Web GUI: sidebar list of every MCP server with live connection state
-- 🟩 `[可用]` [sonettogu14-dsh-session-smart-rename](https://github.com/SonettoGu14/dsh-session-smart-rename) ★0 — DSH Web GUI plugin: a sidebar "Smart rename" action reads the session conversation, asks its own model for a c
+- 🟩 `[可用]` [dsh-mcp-status](https://github.com/GakkiLov3/dsh-mcp-status) ★0 — MCP server panel for the DeepSeek Harness Web GUI: sidebar list of every MCP server with live connection state
+- 🟩 `[可用]` [dsh-session-smart-rename](https://github.com/GakkiLov3/dsh-session-smart-rename) ★0 — DSH Web GUI plugin: a sidebar "Smart rename" action reads the session conversation, asks its own model for a c
 - 🟩 `[可用]` [songwenhao-onedark-dsh-theme](https://github.com/songwenhao/onedark-dsh-theme) ★0 — One Dark Pro themes for DeepSeek Harness (dsh) - Desktop / Web GUI / dsh-TUI
 - 🟩 `[可用]` [songzhou666-dsh-spiral](https://github.com/songzhou666/dsh-spiral) ★0 — SemanticNebula · 语义星云 — decorative DSH / DeepSeek Harness plugin: every prompt becomes a rotating four-arm spi
 - 🟩 `[可用]` [sonruozimu-mbcc-console-wallpaper](https://github.com/sonruozimu/mbcc-console-wallpaper) ★0 — MBCC console theme for DeepSeek Harness: skippable opening video plus a local wallpaper library (upload, slide
@@ -8591,7 +8591,7 @@
 - 🟨 `[不兼容]` [enterhalf-dsh-session-colorful-unread-pin-job](https://github.com/enterhalf/dsh-session-colorful-unread-pin-jobs) ★0 — Colors every session title in the DSH sidebar by state — unread (blue running / green done), pinned (yellow),
 - 🟨 `[不兼容]` [eos010-dsh-selection-ask](https://github.com/Eos010/dsh-selection-ask) ★0 — DSH（DeepSeek Harness）网页版的划词引用插件：选中任意文本 → 就地写批注 → 变成带编号的引用胶囊落进输入框，原文同时留下高亮与编号
 - 🟨 `[不兼容]` [ethanrise-dsh-privacy-gateway](https://github.com/ethanrise/dsh-privacy-gateway) ★0 — DSH 本地隐私网关：对话发给模型前脱敏个人信息，原文只在本机界面还原显示，并可生成 CSV/XLSX 脱敏副本
-- 🟨 `[不兼容]` [explorer-exe-bilibili-plugin-shot](https://github.com/explorer-exe-bilibili/Plugin-shot) ★0 — 万物皆插件的截图工具：Windows 即用，Linux X11/Wayland 已验证（单显示器）
+- 🟨 `[不兼容]` [PlugFoundry](https://github.com/explorer-exe-bilibili/PlugFoundry) ★0 — 万物皆插件的截图工具：Windows 即用，Linux X11/Wayland 已验证（单显示器）
 - 🟨 `[不兼容]` [explorrrr-dsh-ollama-web](https://github.com/explorrrr/dsh-ollama-web) ★0 — Ollama Cloud web search provider for DeepSeek Harness (DSH) with a Web UI settings card.
 - 🟨 `[不兼容]` [exstaramazing-dsh-aqua-0-2-adapt](https://github.com/EXstarAmazing/dsh-aqua-0.2-adapt) ★0 — Aqua 玻璃主题 · DSH 0.2 适配版（上游 WYH66666666/DSH-Transparent-UI-Plugin 的兼容补丁分支）
 - 🟨 `[不兼容]` [f1426912008-dsh-stock-ticker](https://github.com/f1426912008/dsh-stock-ticker) ★0 — DeepSeek Harness（DSH）Web GUI 的实时股票盯盘插件：A 股自选股迷你窗口，含分时曲线、悬停详情卡与自选股设置页
@@ -8862,7 +8862,7 @@
 - 🟨 `[不兼容]` [luicarstar-dsh-simple-search](https://github.com/luicarstar/dsh-simple-search) ★0 — Content-only session search for DeepSeek Harness: one header button, one query box, jump to the hit.
 - 🟨 `[不兼容]` [luisarg03-dsh-memory-vault](https://github.com/Luisarg03/dsh-memory-vault) ★0 — Memoria OKF persistente para DeepSeek Harness: MCP server (SQLite FTS5 + markdown) + plugins memory-mcp / memo
 - 🟨 `[不兼容]` [lumogress-dsh-skill-navigator](https://github.com/LUMOGRESS/dsh-skill-navigator) ★0 — DSH skill quick-picker and manager: one-click quick-pick (categories/search/context recommendations) + managem
-- 🟨 `[不兼容]` [luorenyu-dsh-deepsearch](https://github.com/luorenyu/dsh-deepsearch) ★0 — Local-first conversation full-text search for DeepSeek Harness
+- 🟨 `[不兼容]` [dsh-supertools](https://github.com/luorenyu/dsh-supertools) ★0 — Local-first conversation full-text search for DeepSeek Harness
 - 🟨 `[不兼容]` [luoshuai990529-dsh-context-snapshot-bar](https://github.com/luoshuai990529/dsh-context-snapshot-bar) ★0 — 一个用于观测 deepseek harness web 的运行时上下文快照和上下文轨迹的 dsh UI插件
 - 🟨 `[不兼容]` [lvxianchao-dsh-video-preview](https://github.com/lvxianchao/dsh-video-preview) ★0 — Streaming video preview for the DeepSeek Harness Web UI sidebar: mp4/webm/mov play in place over an authentica
 - 🟨 `[不兼容]` [lw-storm-dsh-plugin-version-management](https://github.com/lw-storm/dsh-plugin-version-management) ★0 — This plugin provides version management and rollback capabilities
