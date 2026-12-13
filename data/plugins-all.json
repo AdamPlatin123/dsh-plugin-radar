@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-12T11:32:54Z",
+ "generated_at": "2026-12-13T09:19:01Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -20343,6 +20343,13 @@
    "verdict": "ok",
    "stars": 0,
    "desc": "DSH plugin: block-level parallel index over session history"
+  },
+  {
+   "repo": "LeonhardtHUST/dsh-approvals-next",
+   "name": "dsh-approvals-next",
+   "verdict": "ok",
+   "stars": 0,
+   "desc": "dsh System One / LLM 混合决策插件 \\| System 1&2 Hybrid Decision Plugin for DeepSeek Harness"
   },
   {
    "repo": "leoriczhao/dsh-session-butler",
@@ -112332,8 +112339,8 @@
    "desc": "给 dsh 免费搜索能力：多站点搜索，包括俄罗斯搜索"
   },
   {
-   "repo": "a839124348/dsh-gewu",
-   "name": "a839124348-dsh-gewu",
+   "repo": "yeyusheng-studio/dsh-gewu",
+   "name": "dsh-gewu",
    "verdict": "ok",
    "stars": 1,
    "desc": "让模型只看结果，不反复读自己的旧草稿"
@@ -120046,8 +120053,8 @@
    "desc": "Minimal DeepSeek Harness plugin: one generate_image tool backed by USTC gateway qwen-image-2.1"
   },
   {
-   "repo": "Asthestarsfalll/dsh-answer-card",
-   "name": "asthestarsfalll-dsh-answer-card",
+   "repo": "Asthestarsfalll/answer-card",
+   "name": "answer-card",
    "verdict": "ok",
    "stars": 0,
    "desc": "macOS 屏幕悬浮卡片：DeepSeek Harness 需要你批准、回答或收尾时，把决定本身搬到屏幕上——点选项就等于在 DSH 里作答，不用切窗口"
@@ -126036,13 +126043,6 @@
    "verdict": "ok",
    "stars": 0,
    "desc": "Local Hy-MT2 translation workspace for DeepSeek Harness (DSH) · 本地实时翻译：左右/上下双栏、段落对照、术语本、历史、自动下载模型"
-  },
-  {
-   "repo": "LeonhardtHUST/dsh-decision-engine",
-   "name": "leonhardthust-dsh-decision-engine",
-   "verdict": "ok",
-   "stars": 0,
-   "desc": "dsh System One / LLM 混合决策插件 \\| System 1&2 Hybrid Decision Plugin for DeepSeek Harness"
   },
   {
    "repo": "lerwa2025-a11y/dsh-plugin-groups",
@@ -189717,8 +189717,8 @@
    "desc": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats."
   },
   {
-   "repo": "aureth-labs/dsh-aurabot-qq",
-   "name": "aureth-labs-dsh-aurabot-qq",
+   "repo": "aureth-labs/dsh-aurabot",
+   "name": "dsh-aurabot",
    "verdict": "pending",
    "stars": 718,
    "desc": "让 DeepSeek Harness 里的 AI 以「大肥鱼」住进 QQ：会聊天、发表情、发语音、记事、发空间、刷 B 站、唱歌"
@@ -198922,8 +198922,8 @@
    "desc": "A temporary dialogue elf designed specifically for DSH"
   },
   {
-   "repo": "wojiao42/dsh-chatgpt-to-memory",
-   "name": "wojiao42-dsh-chatgpt-to-memory",
+   "repo": "wojiao42/dsh-chat-to-memory",
+   "name": "dsh-chat-to-memory",
    "verdict": "ok",
    "stars": 0,
    "desc": "Turns your official ChatGPT data export into durable memory candidates for DeepSeek Harness: scans the export,"
@@ -211501,8 +211501,8 @@
    "desc": "—"
   },
   {
-   "repo": "loftspire/dsh-github-inventory",
-   "name": "loftspire-dsh-github-inventory",
+   "repo": "loftspire/dsh-extension-inventory",
+   "name": "dsh-extension-inventory",
    "verdict": "ok",
    "stars": 2,
    "desc": "给 DeepSeek Harness 设置页加一页「本地扩展清单」：看清从 GitHub 装了什么、能干什么、装在哪、有没有新版本，不用的技能随手关掉"
@@ -225921,8 +225921,8 @@
    "desc": "Project secret management for the DeepSeek Harness: monorepo .env discovery, comment-preserving edits, and a D"
   },
   {
-   "repo": "LighghtEeloo/dsh-vcs-panel",
-   "name": "lighghteeloo-dsh-vcs-panel",
+   "repo": "miorin-chan/dsh-vcs-panel",
+   "name": "dsh-vcs-panel",
    "verdict": "pending",
    "stars": 0,
    "desc": "Version control panel for DeepSeek Harness: working changes, their diffs, and history with a lane graph, for G"
@@ -228707,8 +228707,8 @@
    "desc": "A developer preview of on-demand browser, document and code-navigation tools for minimal-by-default DeepSeek H"
   },
   {
-   "repo": "ramin-mahmoodi/deepseek-rtl",
-   "name": "ramin-mahmoodi-deepseek-rtl",
+   "repo": "0xramin/deepseek-rtl",
+   "name": "deepseek-rtl",
    "verdict": "ok",
    "stars": 0,
    "desc": "Persian RTL plugin for DeepSeek Harness — smart bidi text, bundled Vazirmatn, one-command install with npx."
@@ -229673,8 +229673,8 @@
    "desc": "Rex terminal context for dsh: live-fetched SessionStart-style system prompt section that follows Rex upgrades"
   },
   {
-   "repo": "SonettoGu14/dsh-tokeneconomizer",
-   "name": "sonettogu14-dsh-tokeneconomizer",
+   "repo": "GakkiLov3/dsh-tokeneconomizer",
+   "name": "dsh-tokeneconomizer",
    "verdict": "ok",
    "stars": 0,
    "desc": "Cache-weighted cost accounting, repository facts and evidence-driven tool pruning for DeepSeek Harness (native"
