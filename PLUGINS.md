@@ -94,6 +94,8 @@
 | DSH-Plugins-Marketplace | [bradeGithub/DSH-Plugins-Marketplace](https://github.com/bradeGithub/DSH-Plugins-Marketplace) | DSH 插件市场：聚合 GitHub `dsh-plugin` 话题插件，Web GUI 一键安装/更新/已安装识别（含预装插件自动比对），静态索引 CI 每 2 小时刷新，中英双语 | ✅ |
 | dsh-doublecheck | [PerryLink/dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck) | 工程纪律插件：交付前三查——需求审讯（grill-requirements 技能）+ 红绿测试证据门 + 对抗评审 + 交付报告与逐维度核对（verify 工作流）；/doublecheck 会话命令、en/zh 双语、npm 已发布 0.6.0 | 待测 |
 | dsh-git-plugin | [IT-coder-Yy/dsh-git-plugin](https://github.com/IT-coder-Yy/dsh-git-plugin) | 面向 DSH Web 的可视化 Git 工作台：查看仓库状态、Diff、分支、提交历史与贮藏，点击执行常用 Git 操作，并安全运行 AI 生成的分步骤 Git 提议；npm `dsh-easygit-plugin` 0.2.1，DSH 0.1.0-rc.6 实测 | 待测 |
+| dsh-ai-review | [lmx494/dsh-ai-review](https://github.com/lmx494/dsh-ai-review) | 异源模型独立审查：`ai_review` 工具把代码/文档/方案交给另一个模型家族的裁判，带 rubric、带行号证据、确定性原文核验与结构化判定；同一家族裁判被拒并自动换源，`plan` 传入时跑两遍（盲审 + 按声明取舍裁决）；只读不改被审对象，审查记录留档并可统计采纳率；npm `dsh-ai-review` | ✅ |
+| dsh-memory-domains | [lmx494/dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) | 人审策展的 agent 记忆库：会话轨迹由 AI 起草成记忆卡，人逐条批准后才入库，每条卡带来源/审核人/状态；四类（mistake/fact/skill/pref）× 领域与全局两级 + 待审层，`memory_search` 带 BM25 与 CJK 二分检索；AI 永不自行写入；npm `dsh-memory-domains` | ✅ |
 
 | dsh-mcp-adapter | [NexusAgentX/dsh-mcp-adapter](https://github.com/NexusAgentX/dsh-mcp-adapter) | 一个 mcp 代理工具：按需 search/describe/call，不把每个 MCP schema 塞进上下文；Web `/mcp` 菜单可添加/连接/授权 | ✅ |
 | dsh-mcp-skill-panel | [lilyblessing/dsh-mcp-skill-panel](https://github.com/lilyblessing/dsh-mcp-skill-panel) | MCP 与技能管理面板：MCP 服务器/Skill 实时启停释放上下文（停用态回填目录工具数）；可选 AI 中间层（mcp_search/mcp_call）按 server 状态过滤可见性、保活启用 + 空闲 30s 回收 | ✅ |
