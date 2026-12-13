@@ -1,4 +1,4 @@
-# 🤖 Agent 能力（5908）
+# 🤖 Agent 能力（5909）
 
 > 数据源与口径见 [PLUGINS-ALL.md](../../PLUGINS-ALL.md)（索引页）；磁贴图例同 README。
 
@@ -2959,6 +2959,7 @@
 - 🟩 `[可用]` [lengrufeng2008-dsh-trading-floor](https://github.com/lengrufeng2008/dsh-trading-floor) ★0 — Read-only DSH session desk: active book, token mix, context, tool time, idle-rate spend, and risk gates
 - 🟩 `[可用]` [leno-whale-dsh-leno-film-eye](https://github.com/leno-whale/dsh-leno-film-eye) ★0 — 鱼眼：让 DSH agent 真的看完一段片子——连续画面、声音形状、剪辑节奏三线对齐（ffmpeg，无云依赖）
 - 🟩 `[可用]` [leolee9086-dsh-better-session-query](https://github.com/leolee9086/dsh-better-session-query) ★0 — DSH plugin: block-level parallel index over session history
+- 🟩 `[可用]` [dsh-approvals-next](https://github.com/LeonhardtHUST/dsh-approvals-next) ★0 — dsh System One / LLM 混合决策插件 \| System 1&2 Hybrid Decision Plugin for DeepSeek Harness
 - 🟩 `[可用]` [leoriczhao-dsh-session-butler](https://github.com/leoriczhao/dsh-session-butler) ★0 — Threadloom — session management plugin for DeepSeek Harness: browse, filter, inspect, batch-manage and trash/r
 - 🟩 `[可用]` [lequait-dsh-context-rescue](https://github.com/Lequait/dsh-context-rescue) ★0 — 给“上下文爆窗”的 DSH 会话叫救护车：识别溢出、把最老历史折叠成结构化摘要、原步重试；运行时零模型调用，可与任何压缩插件共存
 - 🟩 `[可用]` [dsh-context-badge](https://github.com/YaoleWu/dsh-context-badge) ★0 — Local-first context notes and todos for DeepSeek Harness, with an optional macOS foreground-window companion.
