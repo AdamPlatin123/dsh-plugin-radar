@@ -2294,7 +2294,7 @@
 - 🟩 `[可用]` [callaumyan-design-dshx-project](https://github.com/callaumyan-design/dshx-project) ★0 — Show and open the session's real project directory from the session header, plus a set_project tool so the mod
 - 🟩 `[可用]` [callaumyan-design-dshx-remote](https://github.com/callaumyan-design/dshx-remote) ★0 — Remote-control DeepSeek Harness from a phone: a paired mobile web app (PWA) over LAN or Tailscale to watch ses
 - 🟩 `[可用]` [callaumyan-design-dshx-skill-manager](https://github.com/callaumyan-design/dshx-skill-manager) ★0 — A DSH settings page listing installed skills with per-skill enable switches and short summaries.
-- ⬜ `[待定]` [calvin-xia-my-dsh-plugins](https://github.com/Calvin-Xia/my-dsh-plugins) ★0 — DeepSeek Harness plugin collection: session insights / error museum
+- ⬜ `[待定]` [dsh-error-museum](https://github.com/Calvin-Xia/dsh-error-museum) ★0 — DeepSeek Harness plugin collection: session insights / error museum
 - 🟩 `[可用]` [cancertin-dsh-set-session-title](https://github.com/CancerTiN/dsh-set-session-title) ★0 — A model-facing set_session_title tool for DeepSeek Harness (dsh) — let the agent rename its own session.
 - 🟩 `[可用]` [canvai1337-dsh-context-compaction-meter](https://github.com/Canvai1337/dsh-context-compaction-meter) ★0 — DeepSeek Harness plugin: merges context-compaction info into the composer's context-usage window, with a compa
 - 🟩 `[可用]` [canvai1337-dsh-enhance-prompt](https://github.com/Canvai1337/dsh-enhance-prompt) ★0 — A DeepSeek Harness (DSH) composer button that rewrites your draft into a clear, sectioned prompt while keeping
@@ -4466,7 +4466,7 @@
 - 🟨 `[不兼容]` [jiuaiwo-dsh-expert](https://github.com/jiuaiwo/dsh-expert) ★8 — T专家 — DeepSeek Harness 插件：22 分类 / 636 位专家名册（中文名与简介全量覆盖），@ 菜单召唤子代理
 - 🟨 `[不兼容]` [lifangjin-dsh-paoding](https://github.com/lifangjin/dsh-paoding) ★8 — 庖丁解牛，游刃有余 —— 把 DSH 编排成角色分工、按需加载的 agent preset
 - 🟨 `[不兼容]` [sensedeal-cue-skills](https://github.com/sensedeal/cue-skills) ★8 — Cue Skills for Agents
-- 🟨 `[不兼容]` [soso-deepseek-harness-plugins-dsh-context-tra](https://github.com/soso-deepseek-harness-plugins/dsh-context-track) ★8 — deepseek harness上下文链路追踪：把一次 agent 会话收成可展开的树
+- 🟨 `[不兼容]` [soso-deepseek-harness-plugins-dsh-context-tra](https://github.com/sysusicily/dsh-context-track) ★8 — deepseek harness上下文链路追踪：把一次 agent 会话收成可展开的树
 - 🟨 `[不兼容]` [summersec-sumsec-skills](https://github.com/SummerSec/SumSec-Skills) ★8 — SummerSec 个人自定义Skill仓库
 - 🟨 `[不兼容]` [wilburli-onlymemory-plugin](https://github.com/wilburli/onlyMemory-plugin) ★8 — 零外部依赖的 LLM 长期记忆插件，专为 \[DeepSeek Harness\] 设计
 - 🟨 `[不兼容]` [2877905731-dsh-think-autoexpand](https://github.com/2877905731/dsh-think-autoexpand) ★7 — dsh-think-autoexpand：让 DeepSeek Harness 里的 Think 思考行始终可见，并在流式输出时自动展开，实时查看 Agent 完整推理过程；保留工具卡折叠体验
@@ -5020,7 +5020,7 @@
 - 🟨 `[不兼容]` [player-yn-dsh-agent-driver-writehere](https://github.com/Player-YN/dsh-agent-driver-writehere) ★1 — Hierarchical long-form writing for DeepSeek Harness — WriteHERE as an agent driver, not extra ReAct tools.
 - 🟨 `[不兼容]` [polaris-smart-dsh-agent-mailbox](https://github.com/polaris-smart/dsh-agent-mailbox) ★1 — dsh (DeepSeek Harness) 跨 agent 信箱插件：mailbox_send/check/reply/list/done/broadcast + task_create/list，桥接 agent-m
 - 🟨 `[不兼容]` [polohot-dsh-adrian-inject-context](https://github.com/polohot/dsh-adrian-inject-context) ★1 — —
-- 🟨 `[不兼容]` [psyduck25-dsh-session-manager](https://github.com/psyduck25/dsh-session-manager) ★1 — DeepSeek Harness 插件：单个会话删除、锁定保护、回收站缓冲与恢复
+- 🟨 `[不兼容]` [dsh-session-manager](https://github.com/Miopsyduck/dsh-session-manager) ★1 — DeepSeek Harness 插件：单个会话删除、锁定保护、回收站缓冲与恢复
 - 🟨 `[不兼容]` [qiaozy-16-dsh-vhcu](https://github.com/qiaozy-16/dsh-vhcu) ★1 — A multimodal Computer Use Agent (CUA) plugin for DSH, featuring on-demand vision, local audio transcription, a
 - 🟨 `[不兼容]` [qinyongliang-dsh-one-gateway](https://github.com/qinyongliang/dsh-one-gateway) ★1 — OpenAI-compatible gateway for every model connected to DeepSeek Harness: groups with failover, aliases, sessio
 - 🟨 `[不兼容]` [qwh15622336051-dsh-prompt-optimizer](https://github.com/qwh15622336051/dsh-prompt-optimizer) ★1 — Prompt optimizer for the DeepSeek Harness composer: rewrite a plain-language draft into a precise prompt, usin

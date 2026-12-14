@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-13T09:19:01Z",
+ "generated_at": "2026-12-14T09:44:02Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -15844,8 +15844,8 @@
    "desc": "A DSH settings page listing installed skills with per-skill enable switches and short summaries."
   },
   {
-   "repo": "Calvin-Xia/my-dsh-plugins",
-   "name": "calvin-xia-my-dsh-plugins",
+   "repo": "Calvin-Xia/dsh-error-museum",
+   "name": "dsh-error-museum",
    "verdict": "pending",
    "stars": 0,
    "desc": "DeepSeek Harness plugin collection: session insights / error museum"
@@ -30334,7 +30334,7 @@
    "desc": "Cue Skills for Agents"
   },
   {
-   "repo": "soso-deepseek-harness-plugins/dsh-context-track",
+   "repo": "sysusicily/dsh-context-track",
    "name": "soso-deepseek-harness-plugins-dsh-context-tra",
    "verdict": "incompatible",
    "stars": 8,
@@ -34156,8 +34156,8 @@
    "desc": "—"
   },
   {
-   "repo": "psyduck25/dsh-session-manager",
-   "name": "psyduck25-dsh-session-manager",
+   "repo": "Miopsyduck/dsh-session-manager",
+   "name": "dsh-session-manager",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "DeepSeek Harness 插件：单个会话删除、锁定保护、回收站缓冲与恢复"
@@ -62695,8 +62695,8 @@
    "desc": "dsh visual aid plugin: lets text-only main models handle images via a vision model"
   },
   {
-   "repo": "shinji00222/dsh-persona-continuity",
-   "name": "shinji00222-dsh-persona-continuity",
+   "repo": "shinji00222/collective-intelligence",
+   "name": "collective-intelligence",
    "verdict": "pending",
    "stars": 1,
    "desc": "每个人格一份独立的跨会话长期记忆（SQLite 持久化、旧对话检索与导入），内置问卷模拟与真人数据校准 · Per-persona cross-session memory and survey simulation f"
@@ -103344,8 +103344,8 @@
    "desc": "`dsh-quick-invoke` 是一个面向 DSH Web 的独立 Cordis 插件，为 Skill、Agent preset 和 Plugin 提供统一的 `/` 快捷入口、候选选择和 Host 命令执行能力"
   },
   {
-   "repo": "TianXie2026/agnes-image-gen",
-   "name": "tianxie2026-agnes-image-gen",
+   "repo": "TianXie2026/dsh-image-gen",
+   "name": "dsh-image-gen",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "DSH 生图插件：侧栏「画图 / 图库」双页面板（文生图 / 图生图 + 查看器）+ 多 API 来源（DPAPI 加密密钥）+ 提示词优化 + 对话工具 agnes_image_generate"
@@ -170635,7 +170635,7 @@
    "desc": "DeepSeek Harness（DSH）常驻余额挂件，基于 MeteorNOX/DeepSeek-Balance-Whale-Widget 修改的铁盆鲸鱼娘版"
   },
   {
-   "repo": "FTShare-Lab/dsh_kline",
+   "repo": "FtShare-Lab/SuperKLine",
    "name": "ftshare-lab-dsh-kline",
    "verdict": "incompatible",
    "stars": 37,
@@ -189661,8 +189661,8 @@
    "desc": "DeepSeek Harness 工具调用安全守卫（防火墙）插件：危险命令拦截、路径白名单、敏感文件黑名单、人工审批与审计"
   },
   {
-   "repo": "zhaoyanbo1/dsh-screenshot-macos",
-   "name": "zhaoyanbo1-dsh-screenshot-macos",
+   "repo": "zhaoyanbo1/dsh-screenshot",
+   "name": "dsh-screenshot",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "Screenshot button for the DeepSeek Harness composer on macOS — drag-select a region, get an attachment."
@@ -194722,8 +194722,8 @@
    "desc": "花费 · DSH 设置页插件：按全部 token（输入 + 缓存读 + 缓存写 + 输出）统计用量，按消息 ID 去重，日账本保留已删除会话的花费"
   },
   {
-   "repo": "xiaoge480/dsh-qzone-diary",
-   "name": "xiaoge480-dsh-qzone-diary",
+   "repo": "xiaoge480/coopanion-dsh-qzone-diary",
+   "name": "coopanion-dsh-qzone-diary",
    "verdict": "ok",
    "stars": 1,
    "desc": "依赖 Ego 浏览器配合养在Coopanion的加装了“大肥鱼功能复合包”，并注入QQ的大肥鱼发送空间动态日记"
