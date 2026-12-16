@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-14T09:44:02Z",
+ "generated_at": "2026-12-16T09:40:28Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -17160,8 +17160,8 @@
    "desc": "DSH MCP Connectors — cross-agent MCP server manager or DeepSeek Harness"
   },
   {
-   "repo": "elegant01/dsh-wb-desk",
-   "name": "elegant01-dsh-wb-desk",
+   "repo": "elegant01/dsh-library",
+   "name": "dsh-library",
    "verdict": "ok",
    "stars": 0,
    "desc": "Agent 原生产物空间：分级写入（新建自动归位 / 修改待确认）+ 固定修订引用"
@@ -22501,8 +22501,8 @@
    "desc": "Security guard plugin for DeepSeek Harness: secret redaction, a shell command denylist, prompt-injection scann"
   },
   {
-   "repo": "OldCat-CN/deepseek-pricing-window",
-   "name": "oldcat-cn-deepseek-pricing-window",
+   "repo": "OldCat-CN/dsh-pricing-window",
+   "name": "dsh-pricing-window",
    "verdict": "ok",
    "stars": 0,
    "desc": "DSH峰谷提示插件：在会话标题栏显示当前 DeepSeek API 处于峰时还是谷时"
@@ -33071,8 +33071,8 @@
    "desc": "Role management, per-role models and skills for native DeepSeek Harness Agent Teams"
   },
   {
-   "repo": "DennisZhangOiler/dsh-dev-workflow",
-   "name": "denniszhangoiler-dsh-dev-workflow",
+   "repo": "DennisZhangOiler/dsh-rd-workflow",
+   "name": "dsh-rd-workflow",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "Non-default Dev Workflow agent preset for DeepSeek Harness"
@@ -88336,8 +88336,8 @@
    "desc": "DSH plugin: open files in the right sidebar, annotate text selections or regions, and send annotations to the"
   },
   {
-   "repo": "yib0601/dsh-turn-cost",
-   "name": "yib0601-dsh-turn-cost",
+   "repo": "yib0601/dsh-session-insight",
+   "name": "dsh-session-insight",
    "verdict": "ok",
    "stars": 0,
    "desc": "DSH 插件：逐轮/会话费用（官方单价 CNY/USD + 峰谷分时）+ 上下文洞察面板（仪表盘 / 上下文页签 / /context 命令）"
@@ -119262,8 +119262,8 @@
    "desc": "DSH 插件：临时目录落点、依赖缓存接管、过期清理"
   },
   {
-   "repo": "6starlong/dsh-starlong",
-   "name": "6starlong-dsh-starlong",
+   "repo": "6starlong/dsh-plugins",
+   "name": "dsh-plugins",
    "verdict": "ok",
    "stars": 0,
    "desc": "Starlong 的 DSH 固执己见套件：一个插件，多个可独立开关的模块"
@@ -156607,8 +156607,8 @@
    "desc": "本地 Pillow 图片处理 MCP：12 工具（信息/缩放/裁剪/转换/压缩/旋转/翻转/缩略图/水印/特效/占位/叠加），离线零成本，经 dsh-mcp-client 接入 DSH"
   },
   {
-   "repo": "todrinkcho/dsh-task-chime-badge",
-   "name": "todrinkcho-dsh-task-chime-badge",
+   "repo": "todrinkcho/dsh-chime",
+   "name": "dsh-chime",
    "verdict": "ok",
    "stars": 1,
    "desc": "Chime and a taskbar overlay badge when a DeepSeek Harness turn finishes or waits for your answer (Windows desk"
@@ -208232,8 +208232,8 @@
    "desc": "A maintained directory of DeepSeek Harness plugins with categories, GitHub sources, install details, security"
   },
   {
-   "repo": "edsml-jz2321/QuoteMem",
-   "name": "edsml-jz2321-quotemem",
+   "repo": "QuoteMem/QuoteMem",
+   "name": "QuoteMem",
    "verdict": "pending",
    "stars": 4,
    "desc": "QuoteMem: auditable long-term memory for LLM agents — quoted byte-span evidence, versioned supersession, tombs"

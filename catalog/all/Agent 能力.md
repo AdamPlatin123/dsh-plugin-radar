@@ -2484,7 +2484,7 @@
 - 🟩 `[可用]` [ekornhq-ekorn](https://github.com/ekornhq/ekorn) ★0 — Lossless, recallable tool-output packing for coding agents
 - 🟩 `[可用]` [elari39-dsh-session-insight](https://github.com/Elari39/dsh-session-insight) ★0 — Read-only session-health strip for the DeepSeek Harness: steps, tool calls, failures, repeats and failure rate
 - ⬜ `[待定]` [elegant01-dsh-mcp-connectors](https://github.com/elegant01/dsh-mcp-connectors) ★0 — DSH MCP Connectors — cross-agent MCP server manager or DeepSeek Harness
-- 🟩 `[可用]` [elegant01-dsh-wb-desk](https://github.com/elegant01/dsh-wb-desk) ★0 — Agent 原生产物空间：分级写入（新建自动归位 / 修改待确认）+ 固定修订引用
+- 🟩 `[可用]` [dsh-library](https://github.com/elegant01/dsh-library) ★0 — Agent 原生产物空间：分级写入（新建自动归位 / 修改待确认）+ 固定修订引用
 - 🟩 `[可用]` [elfgzp-dsh-agent-team-playbook](https://github.com/elfgzp/dsh-agent-team-playbook) ★0 — DSH Agent Teams 实战手册：名额规划、任务状态机、角色契约与踩坑（非官方）
 - ⬜ `[待定]` [elfgzp-dsh-session-bridge](https://github.com/elfgzp/dsh-session-bridge) ★0 — Let a DeepSeek Harness agent open foreground sessions, drive them and read the result back.
 - ⬜ `[待定]` [elfgzp-dsh-unified-model](https://github.com/elfgzp/dsh-unified-model) ★0 — Switch model and reasoning effort across every DeepSeek Harness session at once — one control, all conversatio
@@ -3285,7 +3285,7 @@
 - 🟩 `[可用]` [ogidimitrov-dsh-peak-cost](https://github.com/ogidimitrov/dsh-peak-cost) ★0 — DeepSeek Harness plugin: live peak-hours status and estimated USD spend for the current session, under the com
 - 🟩 `[可用]` [ohmykreee-dsh-remote-control](https://github.com/ohmykreee/dsh-remote-control) ★0 — A touch-first LAN remote control for DeepSeek Harness Desktop with clock, weather, notifications, sessions, ba
 - 🟩 `[可用]` [okaditya84-dsh-agent-sentinel](https://github.com/okaditya84/dsh-agent-sentinel) ★0 — Security guard plugin for DeepSeek Harness: secret redaction, a shell command denylist, prompt-injection scann
-- 🟩 `[可用]` [oldcat-cn-deepseek-pricing-window](https://github.com/OldCat-CN/deepseek-pricing-window) ★0 — DSH峰谷提示插件：在会话标题栏显示当前 DeepSeek API 处于峰时还是谷时
+- 🟩 `[可用]` [dsh-pricing-window](https://github.com/OldCat-CN/dsh-pricing-window) ★0 — DSH峰谷提示插件：在会话标题栏显示当前 DeepSeek API 处于峰时还是谷时
 - ⬜ `[待定]` [olina1ye-internal-skill-workshop-plugin](https://github.com/Olina1Ye/internal-skill-workshop-plugin) ★0 — Team Skill Hub · 团队 Skill 中心：连接 Skill Base，浏览团队共享技能并一键安装到 DeepSeek Harness Web
 - ⬜ `[待定]` [omdsh-dev-dsh-preset-inspector](https://github.com/omdsh-dev/dsh-preset-inspector) ★0 — Agent preset 检查器：看清每个 preset 的层来源、装配树、提示词与工具（DeepSeek Harness 插件）
 - 🟩 `[可用]` [onezeroyl-dsh-desktop-alerts](https://github.com/onezeroyl/dsh-desktop-alerts) ★0 — Desktop effect alerts for dsh: fireworks on turn completion, deep-green breathing border for approvals, unread
@@ -4863,7 +4863,7 @@
 - 🟨 `[不兼容]` [dawnivers-dsh-orchestrator](https://github.com/Dawnivers/dsh-orchestrator) ★1 — DSH 多模型编码编排插件：独立 planner / worker / reviewer 路由、逐任务源码可行性自检、定向修复轮与结构化复核清单
 - 🟨 `[不兼容]` [dd2673-dsh-cross-session-agent](https://github.com/dd2673/dsh-cross-session-agent) ★1 — Unofficial safe peer discovery, messaging, receipts, and bounded context projection for DeepSeek Harness agent
 - 🟨 `[不兼容]` [delthin-dsh-agent-roles](https://github.com/Delthin/dsh-agent-roles) ★1 — Role management, per-role models and skills for native DeepSeek Harness Agent Teams
-- 🟨 `[不兼容]` [denniszhangoiler-dsh-dev-workflow](https://github.com/DennisZhangOiler/dsh-dev-workflow) ★1 — Non-default Dev Workflow agent preset for DeepSeek Harness
+- 🟨 `[不兼容]` [dsh-rd-workflow](https://github.com/DennisZhangOiler/dsh-rd-workflow) ★1 — Non-default Dev Workflow agent preset for DeepSeek Harness
 - 🟨 `[不兼容]` [dff652-deepseek-harness-community-plugins](https://github.com/dff652/deepseek-harness-community-plugins) ★1 — Reviewed configuration-only DeepSeek Harness bundles for AI Asset Hub, Agent Mail, and AgentMemory
 - 🟨 `[不兼容]` [diluka-dsh-afk](https://github.com/Diluka/dsh-afk) ★1 — DSH AFK 插件：全局或会话级自动应答、禁用提问与持久未读记录
 - 🟨 `[不兼容]` [dingguangyi0-dsh-plugin-migration-workbuddy](https://github.com/dingguangyi0/dsh-plugin-migration-workbuddy) ★1 — Migrate WorkBuddy sessions, memories, MCP drafts, and automation tasks into DSH — preview-first, read-only on
