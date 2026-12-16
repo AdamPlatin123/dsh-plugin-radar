@@ -6962,7 +6962,7 @@
 - 🟩 `[可用]` [yhprime-dsh-theme-picker](https://github.com/yhPrime/dsh-theme-picker) ★0 — —
 - 🟩 `[可用]` [yhx888-dsh-free-egg-credits](https://github.com/Yhx888/dsh-free-egg-credits) ★0 — Free Egg 积分：在 DSH 侧边栏看 WorkBuddy / Qoder 账号积分、今日额度、签到状态与每轮消耗，支持一键切换优先消耗平台；适合已装 WorkBuddy2API / qoder2api-hub 的
 - 🟩 `[可用]` [yhzed-dsh-doc-annotate](https://github.com/YHzed/dsh-doc-annotate) ★0 — DSH plugin: open files in the right sidebar, annotate text selections or regions, and send annotations to the
-- 🟩 `[可用]` [yib0601-dsh-turn-cost](https://github.com/yib0601/dsh-turn-cost) ★0 — DSH 插件：逐轮/会话费用（官方单价 CNY/USD + 峰谷分时）+ 上下文洞察面板（仪表盘 / 上下文页签 / /context 命令）
+- 🟩 `[可用]` [dsh-session-insight](https://github.com/yib0601/dsh-session-insight) ★0 — DSH 插件：逐轮/会话费用（官方单价 CNY/USD + 峰谷分时）+ 上下文洞察面板（仪表盘 / 上下文页签 / /context 命令）
 - 🟩 `[可用]` [yichao-agent-dsh-session-fold](https://github.com/yichao-agent/dsh-superagent-session-fold) ★0 — dsh-plugin for DeepSeek Harness: contain dsh-superagent worker sessions in one sidebar status row instead of d
 - 🟩 `[可用]` [yicheng-zzz-jarvis-skin-publish-dsh-client-ui](https://github.com/YiCheng-Zzz/jarvis-skin-publish-dsh-client-ui-skin-jarvis-own) ★0 — 独立的贾维斯皮肤
 - ⬜ `[待定]` [yiiii719-dsh-phone-bridge](https://github.com/yiiii719/dsh-phone-bridge) ★0 — WeChat bridge + phone layout for DeepSeek Harness: chat with your DSH from WeChat (text, images, files, daily
