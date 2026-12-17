@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-16T09:40:28Z",
+ "generated_at": "2026-12-17T01:58:12Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -90548,8 +90548,8 @@
    "desc": "DeepSeek Harness (DSH) 提示词工程插件"
   },
   {
-   "repo": "AIpRoBuilder/FlowX",
-   "name": "aiprobuilder-flowx",
+   "repo": "AIpRoBuilder/Utter",
+   "name": "Utter",
    "verdict": "incompatible",
    "stars": 232,
    "desc": "MCP server and Python SDK that generates, runs and refines AI agent workflows from natural language (Generativ"
@@ -144658,8 +144658,8 @@
    "desc": "—"
   },
   {
-   "repo": "omdsh-dev/dsh-typwriter",
-   "name": "dsh-typwriter",
+   "repo": "Fisfzy/dsh-typwriter",
+   "name": "fisfzy-dsh-typwriter",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "—"
@@ -204389,8 +204389,8 @@
    "desc": "Bridge Deepseek-harness into Claude Code for review, critique, delegation, and session import."
   },
   {
-   "repo": "mengwEX/dsh-block-ptc",
-   "name": "mengwex-dsh-block-ptc",
+   "repo": "mengwEX/infinite-context",
+   "name": "infinite-context",
    "verdict": "pending",
    "stars": 104,
    "desc": "AI-managed Auto Compact for DeepSeek Harness: the agent decides when to compact context and what to retain bas"
