@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-17T01:58:12Z",
+ "generated_at": "2026-12-18T01:02:23Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -570,8 +570,8 @@
    "desc": "DeepSeek Harness plugin: let top-level sessions find, message, and spawn each other (session_list / session_se"
   },
   {
-   "repo": "bruc3van/dsh-desktop-pro",
-   "name": "dsh-desktop-pro",
+   "repo": "bruc3van/dsmatrix",
+   "name": "dsmatrix",
    "verdict": "pending",
    "stars": 98,
    "desc": "DeepSeek Harness 专业版，主打企业级配置：模型、插件、Skill 和工具权限统一下发，自带管理控制台、模型网关和防篡改审计；个人也能直接用"
