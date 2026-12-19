@@ -1,4 +1,4 @@
-# 🔌 Web UI 增强（9337）
+# 🔌 Web UI 增强（9338）
 
 > 数据源与口径见 [PLUGINS-ALL.md](../../PLUGINS-ALL.md)（索引页）；磁贴图例同 README。
 
@@ -8012,6 +8012,7 @@
 - 🟨 `[不兼容]` [cup113-personal-track](https://github.com/ds-hu/dsh-personal-track) ★1 — DeepSeek Harness（DSH）插件：右侧栏每日习惯看板 + 主区域统计页
 - 🟨 `[不兼容]` [cxv117793-blip-dsh-sidebar-overflow](https://github.com/cxv117793-blip/dsh-sidebar-overflow) ★1 — DeepSeek Harness plugin: pick which left-sidebar entries stay visible, collect the rest into a More menu
 - 🟨 `[不兼容]` [daftai2026-pdsh](https://github.com/daftAI2026/PDSH) ★1 — DeepSeek Harness plugin for sidebar masking, display aliases, and local screenshot editing
+- 🟨 `[不兼容]` [dsh-ssh-panel](https://github.com/DaozeTang/dsh-ssh-panel) ★1 — —
 - 🟨 `[不兼容]` [darbechan-dsh-qizhoucnc-cam](https://github.com/DarbeChan/dsh-qizhoucnc-cam) ★1 — DSH plugin: Qizhou CNC CAM — NC toolpath recognition, 3D preview, full editor, and theme integration.
 - 🟨 `[不兼容]` [dashingmonkey-dsh-git-panel](https://github.com/DashingMonkey/dsh-git-panel) ★1 — deepseek-harness DSH Web 的 Git 工作区面板
 - 🟨 `[不兼容]` [dayi-z-gitcompass](https://github.com/Dayi-Z/dsh-git-manager) ★1 — GitHub-connected visual git panel for DeepSeek Harness - branch switcher, file-level approval cards, PR/issue
