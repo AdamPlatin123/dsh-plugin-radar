@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-18T01:02:23Z",
+ "generated_at": "2026-12-19T00:56:37Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -12960,8 +12960,8 @@
    "desc": "Memory for AI agents that remembers what changed—not just what was said"
   },
   {
-   "repo": "wangchengxin666/metis",
-   "name": "metis",
+   "repo": "wangchengxin666/dsh-dock",
+   "name": "wangchengxin666-dsh-dock",
    "verdict": "pending",
    "stars": 1,
    "desc": "Self-hosted multi-user cloud workspaces & control plane for DeepSeek Harness (DSH) — isolated Docker Agent OS"
@@ -95595,6 +95595,13 @@
    "desc": "DeepSeek Harness plugin for sidebar masking, display aliases, and local screenshot editing"
   },
   {
+   "repo": "DaozeTang/dsh-ssh-panel",
+   "name": "dsh-ssh-panel",
+   "verdict": "incompatible",
+   "stars": 1,
+   "desc": "—"
+  },
+  {
    "repo": "DarbeChan/dsh-qizhoucnc-cam",
    "name": "darbechan-dsh-qizhoucnc-cam",
    "verdict": "incompatible",
@@ -128852,7 +128859,7 @@
    "desc": "—"
   },
   {
-   "repo": "tao-1abs/dsh-sync",
+   "repo": "tao200967/dsh-sync",
    "name": "dsh-sync",
    "verdict": "pending",
    "stars": 0,
@@ -144485,13 +144492,6 @@
   {
    "repo": "CyBerKitTen0009/dsh-quota-dashboard",
    "name": "cyberkitten0009-dsh-quota-dashboard",
-   "verdict": "incompatible",
-   "stars": 1,
-   "desc": "—"
-  },
-  {
-   "repo": "DaozeTang/dsh-harbor",
-   "name": "daozetang-dsh-harbor",
    "verdict": "incompatible",
    "stars": 1,
    "desc": "—"
@@ -181821,8 +181821,8 @@
    "desc": "Import DeepSeek Harness's own session logs (session.v4.jsonl.zstd) into the current profile."
   },
   {
-   "repo": "femnn/dsh-plugin-remote-control",
-   "name": "femnn-dsh-plugin-remote-control",
+   "repo": "femnn/dsh-device-fleet",
+   "name": "dsh-device-fleet",
    "verdict": "ok",
    "stars": 0,
    "desc": "DSH 右侧栏的安卓手机/电视远程操控台：自动发现连接、实时画面与点按、AI 看图操控、投屏、发文件装 APK"
@@ -190564,8 +190564,8 @@
    "desc": "在 dsh（DeepSeek Harness）里使用你的 ChatGPT / Codex 订阅"
   },
   {
-   "repo": "SamuelChung2010/DSHift",
-   "name": "samuelchung2010-dshift",
+   "repo": "SamuelChung2010/dsh-better-chat",
+   "name": "dsh-better-chat",
    "verdict": "pending",
    "stars": 8,
    "desc": "为 DeepSeek Harness 提供类似 ChatGPT 的原生聊天体验，支持联网搜索、深度思考、附件解析、会话管理、长期记忆、跨 AI 记忆迁移、DeepSeek 聊天记录导入，以及 Chat / Agent 双"
