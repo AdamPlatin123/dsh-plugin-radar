@@ -251,6 +251,7 @@
 | dsh-skill-pack-security | [PerryLink/dsh-skill-pack-security](https://github.com/PerryLink/dsh-skill-pack-security) | 安全审计方法论技能包：八个 agent 技能（密钥扫描、依赖审计、供应链评审、提示注入审查、审计总编排、威胁建模、漏洞情报、事件响应），中英双版本；`dsh plugin add @perrylink/dsh-skill-pack-security-provider` 一键挂载 | 待测 |
 | dsh-plugin-upgrade-015 | [PerryLink/dsh-plugin-upgrade-015](https://github.com/PerryLink/dsh-plugin-upgrade-015) | 合并双版本支线的插件升级技能：0.1.3-alpha.1 → 0.1.5-rc.1 两条闭合支线（leg A/B），带证据的版本卡 + 零依赖 20 接缝扫描器（bundle 技能 + npx CLI），防止客户端半静默不挂载被误判为「类型检查绿」；官方唯一仓库，取代已 404 的 dsh-plugin-upgrade / dsh-plugin-upgrade-rc1 两个旧版本锁包 | 待测 |
 | dsh-skill-starter | [ymck-x/dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) | 技能管理器：自带 6 个基础技能与 20 个中文工程流程技能包（拷问需求、拆票、TDD、双轴代码审查、复盘），按「你遇到的问题」分组展示；模型可在对话里直接读写技能库，升级技能包不会覆盖你改过的文件 | 待测 |
+| powershell-skills | [agent-shells/powershell-skills](https://github.com/agent-shells/powershell-skills) | PowerShell 技能与护栏：面向 Windows 上 AI agent 的安全命令形态、只读 cmdlet 白名单、外部命令超时控制、失败分类与模式目录；npm \`@agent-shells/powershell-skills\`，dsh.bundle.patch 指向已提交的 cordis.patch.yml | 待测 |
 
 ## 📡 远程渠道
 
