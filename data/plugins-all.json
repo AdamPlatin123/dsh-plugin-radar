@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-19T00:56:37Z",
+ "generated_at": "2026-12-20T00:04:06Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -7409,7 +7409,7 @@
    "desc": "把一套经过真实项目校正的开发治理方法，按需加载到 agent 的上下文里"
   },
   {
-   "repo": "yixin2021/dsh-skill-manager",
+   "repo": "xintrace/dsh-skill-manager",
    "name": "dsh-skill-manager",
    "verdict": "pending",
    "stars": 2,
@@ -120564,7 +120564,7 @@
    "desc": "—"
   },
   {
-   "repo": "c225820h/DeepSeek_Harness-SMB",
+   "repo": "c225820h/dsh-smb",
    "name": "c225820h-deepseek-harness-smb",
    "verdict": "pending",
    "stars": 0,
@@ -154444,7 +154444,7 @@
    "desc": "—"
   },
   {
-   "repo": "iskadevs/dsh-desktop",
+   "repo": "Menelthor/dsh-desktop",
    "name": "dsh-desktop",
    "verdict": "ok",
    "stars": 2,
@@ -160219,7 +160219,7 @@
    "desc": "DSH plugin for controlling browsers (CDP/Playwright) — DeepSeek Harness 操控浏览器插件"
   },
   {
-   "repo": "tao1abs/deepseek-harness-desktop",
+   "repo": "tao200967/deepseek-harness-desktop",
    "name": "deepseek-harness-desktop",
    "verdict": "ok",
    "stars": 0,
