@@ -6,7 +6,7 @@
 - ⬜ `[待定]` [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) ★8109 — DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse i
 - 🟩 `[可用]` [elysia395-dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) ★7885 — 把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应
 - 🟩 `[可用]` [meteornox-deepseek-balance-whale-widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) ★7426 — DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额
-- ⬜ `[待定]` [zseven-w-openpencil](https://github.com/ZSeven-W/openpencil) ★7319 — The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams
+- ⬜ `[待定]` [op-studio](https://github.com/ZSeven-W/op-studio) ★7319 — The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams
 - 🟩 `[可用]` [loopx](https://github.com/loopx-project/loopx) ★6746 — —
 - ⬜ `[待定]` [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) ★5284 — 开放的侧边栏底座，支持三方拓展注册新侧边栏页面
 - 🟩 `[可用]` [modlens](https://github.com/liustack/modlens) ★5057 — The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent

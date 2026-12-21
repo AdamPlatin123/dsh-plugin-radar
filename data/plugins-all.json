@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-20T00:04:06Z",
+ "generated_at": "2026-12-21T00:46:26Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -40267,8 +40267,8 @@
    "desc": "DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额"
   },
   {
-   "repo": "ZSeven-W/openpencil",
-   "name": "zseven-w-openpencil",
+   "repo": "ZSeven-W/op-studio",
+   "name": "op-studio",
    "verdict": "pending",
    "stars": 7319,
    "desc": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams"
