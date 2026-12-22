@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-21T00:46:26Z",
+ "generated_at": "2026-12-22T02:55:13Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -29802,8 +29802,8 @@
    "desc": "DSH工作区内跨会话记忆插件"
   },
   {
-   "repo": "Yunado/dsh-qwen-local-qol",
-   "name": "dsh-qwen-local-qol",
+   "repo": "Yunado/dsh-local-qol",
+   "name": "dsh-local-qol",
    "verdict": "incompatible",
    "stars": 26,
    "desc": "DeepSeek Harness QoL plugin for the local Qwen3.8 line (27B/Flash-Next): per-request thinking budgets, a compa"
@@ -90380,8 +90380,8 @@
    "desc": "VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchm"
   },
   {
-   "repo": "dream-num/univer-workspace",
-   "name": "dream-num-univer-workspace",
+   "repo": "dream-num/officelab",
+   "name": "officelab",
    "verdict": "incompatible",
    "stars": 2236,
    "desc": "Manage the Office content your agents create"
@@ -90653,8 +90653,8 @@
    "desc": "Unified Harness TUI (ACP client)"
   },
   {
-   "repo": "jingyi0605/Codingns4DSH",
-   "name": "jingyi0605-codingns4dsh",
+   "repo": "jingyi0605/dsh-more-agents",
+   "name": "dsh-more-agents",
    "verdict": "incompatible",
    "stars": 81,
    "desc": "把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面"
