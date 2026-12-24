@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-22T02:55:13Z",
+ "generated_at": "2026-12-24T01:57:57Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -199993,8 +199993,8 @@
    "desc": "家庭助手：基于 DeepSeek Harness 的多成员独立微信助手、提醒、个性化日报与 Owner 工作台"
   },
   {
-   "repo": "shiker1996/wechat-editroom",
-   "name": "shiker1996-wechat-editroom",
+   "repo": "shiker1996/jianzi-editroom",
+   "name": "jianzi-editroom",
    "verdict": "incompatible",
    "stars": 13,
    "desc": "见字 · 公众号编辑工作台：本地优先的中文内容编辑与图文生产工作台"
