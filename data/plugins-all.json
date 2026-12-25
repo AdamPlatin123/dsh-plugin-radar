@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-24T01:57:57Z",
+ "generated_at": "2026-12-25T01:52:52Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -31923,8 +31923,8 @@
    "desc": "Windows computer use for DeepSeek Harness agents  screenshot, click, type, scroll, with an on-screen indicator"
   },
   {
-   "repo": "DecarbonizedGlucose/dsh-memory-note",
-   "name": "decarbonizedglucose-dsh-memory-note",
+   "repo": "caelum-z/dsh-memory-note",
+   "name": "dsh-memory-note",
    "verdict": "incompatible",
    "stars": 2,
    "desc": "Lightweight local cross-session memory for DeepSeek Harness"
@@ -36620,8 +36620,8 @@
    "desc": "Automatic plan-first role delegation for DeepSeek Harness with dependency-aware workers and final review"
   },
   {
-   "repo": "Haven-hvn/deepseek-harness-web3-agent-stack",
-   "name": "haven-hvn-deepseek-harness-web3-agent-stack",
+   "repo": "openfilebot/openfilebot",
+   "name": "openfilebot",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "web3 extensions for the deepseek harness where everything is a plugin"
@@ -118513,11 +118513,11 @@
    "desc": "Authentication and security hardening plugin for DeepSeek Harness"
   },
   {
-   "repo": "Zero-Ke/dsh-plugin",
-   "name": "zero-ke-dsh-plugin",
+   "repo": "huazetan/dsh-plugin",
+   "name": "dsh-plugin",
    "verdict": "pending",
    "stars": 1,
-   "desc": "—"
+   "desc": "— 〔PR〕"
   },
   {
    "repo": "ZeroClave/zeroclave-dsh-privacy",
@@ -123896,8 +123896,8 @@
    "desc": "DSH plugin — export part of a conversation as editable Markdown or a PNG card"
   },
   {
-   "repo": "Heldea-xianmiao/dsp-deepseek-peak",
-   "name": "heldea-xianmiao-dsp-deepseek-peak",
+   "repo": "bingyuanshangdexianmiao/dsp-deepseek-peak",
+   "name": "dsp-deepseek-peak",
    "verdict": "ok",
    "stars": 0,
    "desc": "DeepSeek Harness plugin: shows DeepSeek API peak/off-peak billing status and asks for confirmation before V4 P"
@@ -148571,8 +148571,8 @@
    "desc": "Declarative health readout for DSH: declare where to read, what counts as healthy, and which verdict each read"
   },
   {
-   "repo": "LambdaJoker/DeepSeek-Harness-Core",
-   "name": "lambdajoker-deepseek-harness-core",
+   "repo": "RandomGlow/DeepSeek-Harness-Core",
+   "name": "DeepSeek-Harness-Core",
    "verdict": "incompatible",
    "stars": 0,
    "desc": "DeepSeek Harness Core（DHC）· AI 人格核心进化插件"
@@ -191019,8 +191019,8 @@
    "desc": "把 QQ 接入 DSH 的部署插件"
   },
   {
-   "repo": "Mvyvn/dsh-desktop-notify",
-   "name": "mvyvn-dsh-desktop-notify",
+   "repo": "YunAxis/dsh-desktop-notify",
+   "name": "dsh-desktop-notify",
    "verdict": "ok",
    "stars": 5,
    "desc": "—"
