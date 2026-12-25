@@ -10,6 +10,8 @@
 
 | 插件 | 仓库 | 说明 | 运行级 |
 |---|---|---|---|
+| dsh-workbuddy-lite | [ccr-wer/dsh-workbuddy-lite](https://github.com/ccr-wer/dsh-workbuddy-lite) | 把 WorkBuddy（国内/国际）、TRAE（国内/国际）、Qoder（国内/国际）与已付费订阅（Claude / ChatGPT-Codex / Antigravity）接入 DSH 作为模型供应商：设置页登录与导入、额度查询与回合结尾额度胶囊、模型推理强度、基于 DSH 会话日志的 token 用量总览（每日/每月）；npm `dsh-workbuddy-lite` | 待测 |
+| dsh-session-compactor | [ccr-wer/dsh-session-compactor](https://github.com/ccr-wer/dsh-session-compactor) | 按 token 预算把长会话切段并逐段摘要，单段不可拆时独占一段，超大上下文自动压缩、无需手动调参；npm `dsh-session-compactor` | 待测 |
 | dsh-xiaomi-tts | [ppy-web/dsh-plugin-xiaomi-mimo-tts](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts) | Xiaomi MiMo TTS 语音朗读：预置/自定义音色、PCM 流式播放、MP3/WAV 完整音频与浏览器语音双向兜底；支持 MiMo 优先/本地优先/关闭本地语音 | 待测 |
 | dsh-wps | [zhengjy01/dsh-wps](https://github.com/zhengjy01/dsh-wps) | WPS / 金山文档云文档集成（官方 SkillHub MCP，mcp__wps__* 工具） | agent |
 | dsh-vercel-mcp | [zhengjy01/dsh-vercel-mcp](https://github.com/zhengjy01/dsh-vercel-mcp) | Vercel MCP connection for DSH: official OAuth 2.0 client flow against mcp.vercel.com; Vercel platform tools under mcp__vercel__* | 待测 |
