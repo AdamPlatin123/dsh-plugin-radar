@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-25T01:52:52Z",
+ "generated_at": "2026-12-26T01:48:55Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -5204,8 +5204,8 @@
    "desc": "DeepSeek Harness plugin: one-click prompt enhancement in the composer toolbar, with style keywords and an inde"
   },
   {
-   "repo": "27Aaron/skills",
-   "name": "skills",
+   "repo": "27Aaron/Skills",
+   "name": "Skills",
    "verdict": "ok",
    "stars": 2,
    "desc": "—"
@@ -91626,7 +91626,7 @@
    "desc": "Git worktree management panel for the DSH Web GUI — adds a project → worktree → sessions dimension to the side"
   },
   {
-   "repo": "jh76111/dsh-session-fork",
+   "repo": "jh-skd/dsh-session-fork",
    "name": "dsh-session-fork",
    "verdict": "incompatible",
    "stars": 9,
@@ -105262,8 +105262,8 @@
    "desc": "Awesome DeepSeek Harness (DSH) Plugin"
   },
   {
-   "repo": "Ruler4396/dsh-launcher",
-   "name": "ruler4396-dsh-launcher",
+   "repo": "leekinbun/dsh-launcher",
+   "name": "dsh-launcher",
    "verdict": "pending",
    "stars": 195,
    "desc": "DeepSeek Harness（dsh）Windows 轻量启动器：双击即用，克制的原生体验 / Lightweight Windows launcher for DeepSeek Harness (dsh) — do"
@@ -116021,8 +116021,8 @@
    "desc": "Per-step, per-turn cost ledger for DeepSeek Harness — a Turns tab that prices every step."
   },
   {
-   "repo": "nsswkj/dsh-typewriter-blip",
-   "name": "nsswkj-dsh-typewriter-blip",
+   "repo": "NyachiQWQ/dsh-typewriter-blip",
+   "name": "dsh-typewriter-blip",
    "verdict": "ok",
    "stars": 1,
    "desc": "Speech blips while the assistant's answer streams - audible even when the window is in the background; swappab"
@@ -166407,7 +166407,7 @@
    "desc": "A Chrome-dino style mini-game for DeepSeek Harness Web: play while waiting for the agent, score from 梁子 to 梁圣"
   },
   {
-   "repo": "StarCried/starlite-dsh",
+   "repo": "StarCried/starlite-desktop",
    "name": "starcried-dsh-inochi2d-pet",
    "verdict": "ok",
    "stars": 4,
