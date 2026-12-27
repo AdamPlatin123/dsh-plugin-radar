@@ -152,9 +152,14 @@ class ReviewRegressions(unittest.TestCase):
             target.write_text((ROOT / 'docs/catalog-highlights.md').read_text())
             def offline_fetch(repo):
                 return repo, 123, 'offline fixture'
-            with patch.object(module, 'fetch', side_effect=offline_fetch), \
+            with patch.object(module, 'fetch', side_effect=offline_fetch) as fetched, \
                     contextlib.redirect_stdout(io.StringIO()):
                 module.main()
+            targets = {p['repo'] for path, group in [(module.CURATED, 'categories'),
+                                                     (module.BUNDLES, 'forms')]
+                       for section in json.loads(Path(path).read_text())[group]
+                       for p in section['plugins']}
+            self.assertCountEqual((call.args[0] for call in fetched.call_args_list), targets)
             self.assertEqual(readme.read_bytes(), b'keep project homepage\n')
             self.assertIn('123★', target.read_text())
             self.assertNotIn('tile-ok.svg', target.read_text())
@@ -293,6 +298,19 @@ class ReviewRegressions(unittest.TestCase):
             with contextlib.redirect_stdout(io.StringIO()), \
                     contextlib.redirect_stderr(io.StringIO()):
                 self.assertEqual(module.validate(root), 0)
+                self.assertEqual(module.validate(root, rendered=True), 1)  # 无快照
+                snap = {'schema': 'radar-snapshot/2', 'run_id': latest['snapshot_run_id'],
+                        'generated_at': latest['generated_at'], 'catalog_entries': [],
+                        'verdict': {'pass': 0, 'fail': 0, 'total': 0, 'cur_image': 'test'}}
+                write_json(root / 'data/snapshots/20261001T000000Z.json', snap)
+                self.assertEqual(module.validate(root, rendered=True), 0)
+                # 新快照到达、尚未渲染时，允许输入滞后；发布时必须对齐。
+                following = root / 'data/snapshots/20261002T000000Z.json'
+                write_json(following, {**snap, 'run_id': following.stem})
+                self.assertEqual(module.validate(root), 0)
+                self.assertEqual(module.validate(root, rendered=True), 1)
+                write_json(following, snap)  # 文件名与 run_id 不符
+                self.assertEqual(module.validate(root, rendered=True), 1)
             # 实验组：schema 仍合法、total_listed 仍相符，仅 stats.ok 虚报 +1
             latest['stats'] = {**latest['stats'], 'ok': latest['stats']['ok'] + 1}
             write_json(root / 'data/latest.json', latest)

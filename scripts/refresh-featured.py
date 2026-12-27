@@ -106,17 +106,19 @@ def main():
     if len(set(brepos)) != len(brepos):
         sys.exit('[中止] 整合包成员存在重复仓库，JSON 需人工校对')
 
+    # 同一仓库可以同时入选两张榜。只查一次，两个位置共享同一结果。
+    targets = list(dict.fromkeys(repos + brepos))
     with ThreadPoolExecutor(max_workers=16) as ex:
-        results = list(ex.map(fetch, repos + brepos))
+        results = list(ex.map(fetch, targets))
     stars, fails = {}, []
-    for repo, r in zip(repos + brepos, results):
+    for repo, r in zip(targets, results):
         if r is None:
             fails.append(f'{repo}(不可达/私有/归档)')
         elif r[0] == 'RETRY_FAIL':
             fails.append(f'{repo}(网络失败)')
         else:
             stars[repo] = r[1]
-    print(f'[fetch] 成功 {len(stars)}/{len(repos) + len(brepos)}')
+    print(f'[fetch] 成功 {len(stars)}/{len(targets)} 个仓库，覆盖 {len(repos) + len(brepos)} 个位置')
     if fails:
         sys.exit(f'[中止] 策展成员查询失败 {len(fails)} 个: {fails[:5]}')
 

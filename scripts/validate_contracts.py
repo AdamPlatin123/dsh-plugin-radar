@@ -8,9 +8,11 @@
 随渲染链发布（try/except 只防解析失败、防不住错误内容）——契约校验进 CI 后此类
 事故在合入前即被拦截。
 
-用法：python3 scripts/validate_contracts.py [repo-root]
+用法：python3 scripts/validate_contracts.py [repo-root] [--rendered]
+--rendered 仅用于导出后，要求最新快照文件名、内部 run_id 和公开指针一致。
 依赖：pip install jsonschema（仅 CI/开发环境需要；引擎运行时零依赖不变）
 """
+import argparse
 import json
 import sys
 from collections import Counter
@@ -23,7 +25,7 @@ TARGETS = [
 ]
 
 
-def validate(root: Path) -> int:
+def validate(root: Path, *, rendered: bool = False) -> int:
     try:
         import jsonschema
     except ImportError:
@@ -83,6 +85,16 @@ def validate(root: Path) -> int:
                 print(f'[contracts] {Path(snaps[-1]).name}: {e.message}', file=sys.stderr)
         else:
             print(f'[contracts] 最新快照 {Path(snaps[-1]).name} 通过（snapshot.schema.json）')
+        if rendered:
+            expected = Path(snaps[-1]).stem
+            actual = docs.get('data/latest.json', {}).get('snapshot_run_id')
+            if not isinstance(doc, dict) or doc.get('run_id') != expected or actual != expected:
+                print(f'[contracts] 最新快照 {expected} 与快照内容或导出指针 {actual} 不一致',
+                      file=sys.stderr)
+                failed = True
+    elif rendered:
+        print('[contracts] 导出后缺少快照文件，拒绝发布', file=sys.stderr)
+        failed = True
     else:
         print('[contracts] 无快照文件，跳过快照校验')
 
@@ -191,8 +203,11 @@ def check_unlocated_ratio(latest: dict) -> bool:
 
 
 def main() -> int:
-    root = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
-    return validate(root)
+    parser = argparse.ArgumentParser()
+    parser.add_argument('root', nargs='?', type=Path, default=Path('.'))
+    parser.add_argument('--rendered', action='store_true')
+    args = parser.parse_args()
+    return validate(args.root, rendered=args.rendered)
 
 
 if __name__ == '__main__':
