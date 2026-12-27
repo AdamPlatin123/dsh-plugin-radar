@@ -1,6 +1,6 @@
 {
  "schema": "dsh-radar/v1",
- "generated_at": "2026-12-26T01:48:55Z",
+ "generated_at": "2026-12-27T01:04:06Z",
  "plugins": [
   {
    "repo": "morluto/rea",
@@ -32161,8 +32161,8 @@
    "desc": "—"
   },
   {
-   "repo": "lau4tin1/dsh-skill-router",
-   "name": "lau4tin1-dsh-skill-router",
+   "repo": "ttianyu2/dsh-skill-router",
+   "name": "dsh-skill-router",
    "verdict": "incompatible",
    "stars": 2,
    "desc": "An automatic skill router for deepseek harness"
@@ -199881,8 +199881,8 @@
    "desc": "DSH 消息编辑插件：编辑已发送的消息并从该处分叉对话，气泡下方带版本计数与树状视图"
   },
   {
-   "repo": "jiezeng2004-design/dsh-chatgpt-bridge",
-   "name": "jiezeng2004-design-dsh-chatgpt-bridge",
+   "repo": "yistar04/dsh-chatgpt-bridge",
+   "name": "dsh-chatgpt-bridge",
    "verdict": "incompatible",
    "stars": 28,
    "desc": "MCP bridge that lets ChatGPT web create, view, continue, and control DeepSeek Harness (DSH) agent sessions."
