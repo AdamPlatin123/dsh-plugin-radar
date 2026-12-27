@@ -4,9 +4,9 @@ name: runner-smoke
 # 外加稳定数据接口契约校验（P0：挡错误内容以合法 JSON 身份入库）。
 on:
   push:
-    paths: ['README.md', 'docs/catalog-highlights.md', 'engine/**', 'scripts/**', 'schema/**', 'site/scripts/**', 'data/*.json', '.github/workflows/runner-smoke.yml']
+    paths: ['README.md', 'docs/catalog-highlights.md', 'engine/**', 'scripts/**', 'schema/**', 'site/scripts/**', 'data/*.json', '.github/workflows/runner-smoke.yml', '.github/workflows/readme-render.yml', '.github/workflows/refresh-*.yml']
   pull_request:
-    paths: ['README.md', 'docs/catalog-highlights.md', 'engine/**', 'scripts/**', 'schema/**', 'site/scripts/**', 'data/*.json', '.github/workflows/runner-smoke.yml']
+    paths: ['README.md', 'docs/catalog-highlights.md', 'engine/**', 'scripts/**', 'schema/**', 'site/scripts/**', 'data/*.json', '.github/workflows/runner-smoke.yml', '.github/workflows/readme-render.yml', '.github/workflows/refresh-*.yml']
   workflow_dispatch:
 
 concurrency:
@@ -46,12 +46,15 @@ jobs:
           python3 -c "import json; n=len(json.load(open('data/plugins-all.json'))['plugins']); assert n>5000, n; print(f'[smoke] 数据接口 OK：{n} 条')"
       - name: 冒烟③ 稳定接口契约校验（schema/radar-v1.schema.json）
         if: ${{ !cancelled() }}
-        run: python3 scripts/validate_contracts.py .
+        run: python3 scripts/validate_contracts.py . --rendered
       - name: 数据与渲染回归检查
         if: ${{ !cancelled() }}
         run: |
           python3 scripts/test_repository_identity.py
           python3 scripts/test_review_regressions.py
+      - name: 星数刷新与缓存保护回归检查
+        if: ${{ !cancelled() }}
+        run: python3 scripts/test_refresh_stars.py
       - name: 站点数据关联回归检查
         if: ${{ !cancelled() }}
         run: python3 site/scripts/test_build_data.py

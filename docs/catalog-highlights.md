@@ -8,8 +8,8 @@
 
 <!-- AUTO:featured:START -->
 
-> 人工策展 55 款插件，按 11 类分组、类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/awesome-50.json）。数据截至 2026-12-02 11:01（UTC+8）。
-> *Human-curated 55 plugins in 11 groups, star-sorted within each; stars auto-refresh every 6 hours (membership via PR to data/awesome-50.json). As of 2026-12-02 11:01 (UTC+8).*
+> 人工策展 54 款插件，按 11 类分组、类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/awesome-50.json）。数据截至 2026-12-02 11:01（UTC+8）。
+> *Human-curated 54 plugins in 11 groups, star-sorted within each; stars auto-refresh every 6 hours (membership via PR to data/awesome-50.json). As of 2026-12-02 11:01 (UTC+8).*
 
 ### 🚀 智力增强 Booster（7）
 *Intelligence Boosters (7)*
@@ -32,13 +32,12 @@
 - [可用记录] **[dsh-annotation](https://github.com/omdsh-dev/dsh-annotation)** · 174★ — 划选文字→批注→随消息发送，回复逐条对照
 - [待定] **[Liang-Saint-Slider](https://github.com/BruzWJ/Liang-Saint-Slider)** · 95★ — 模型与思考力度选择滑条
 
-### ⌨️ 终端与桌面端（5）
-*Terminal & Desktop (5)*
+### ⌨️ 终端与桌面端（4）
+*Terminal & Desktop (4)*
 
 - [待定] **[dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** · 37178★ — 生态最高星桌面客户端（21.5k★，原 deepseek-harness-desktop 再改名）：万物皆插件、桌面本身也是插件（雷达重测中；rc.8 源码路径实测 ✅）
 - [待定] **[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)** · 8555★ — 官方尚无终端 TUI 的补位之作：Claude Code 风格全屏交互终端——像素鲸鱼顶栏、实时状态行、思考流式展开；Cordis 插件形态（dsh plugin add dsh-tui 即装），三仓协作生态与 npm 分发；★3907 TUI 品类头牌（维护者手测通过背书）
 - [未索引] **[deepseek-harness-desktop](https://github.com/hairyf/deepseek-harness-desktop)** · 3816★ — Tauri 桌面版：5MB 安装包零环境配置，Win/macOS/Linux
-- [不兼容记录] **[oh-dsh](https://github.com/hust-open-atom-club/oh-dsh)** · 326★ — 社区发行版：桌面/Web/TUI 三形态统一体验
 - [待定] **[dsh-tianshu-tui](https://github.com/huiliyi37/dsh-tianshu-tui)** · 318★ — 自研 ANSI 渲染的极简终端 UI
 
 ### 👁 视觉与多模态（4）
@@ -118,8 +117,8 @@
 
 <!-- AUTO:bundles:START -->
 
-> 人工策展 16 个整合包：内测成员作品置顶，其下按预设套件 / 能力合集 / 发行版 / 配方管理器四形态分组，类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/bundles.json）。数据截至 2026-12-02 11:01（UTC+8）。
-> *Human-curated 16 bundles: insider picks pinned on top, then presets / collections / distributions / recipe managers, star-sorted; auto-refreshed every 6 hours. As of 2026-12-02 11:01 (UTC+8).*
+> 人工策展 15 个整合包：内测成员作品置顶，其下按预设套件 / 能力合集 / 发行版 / 配方管理器四形态分组，类内按星标排序；星标每 6 小时自动刷新（成员调整请提 PR 修改 data/bundles.json）。数据截至 2026-12-02 11:01（UTC+8）。
+> *Human-curated 15 bundles: insider picks pinned on top, then presets / collections / distributions / recipe managers, star-sorted; auto-refreshed every 6 hours. As of 2026-12-02 11:01 (UTC+8).*
 
 ### ⭐ 内测成员作品（1）
 *Insider Members (1)*
@@ -146,10 +145,9 @@
 - [待定] **[dsh-daily-kit](https://github.com/zhouwei713/dsh-daily-kit)** · 1★ — 日常插件集合：16 插件 monorepo + 4 bundle，含 596 单测
 - [待定] **[dsh-plugins](https://github.com/MkaliezZ/dsh-plugins)** · 0★ — DSH 插件家族索引：agentfuse / evidence-task-board / test-normalizer 等 16 插件合集（monorepo）
 
-### 📀 发行版（2）
-*Distributions (2)*
+### 📀 发行版（1）
+*Distributions (1)*
 
-- [不兼容记录] **[oh-dsh](https://github.com/hust-open-atom-club/oh-dsh)** · 326★ — 社区发行版：桌面/Web/TUI 三形态统一体验
 - [不兼容记录] **[Bigfish](https://github.com/turtle2209/Bigfish)** · 321★ — 第三方桌面端发行版：内置 Node 运行时，双击即用（雷达判需适配——发行版形态非单插件安装）
 
 ### 📑 配方管理器（1）

@@ -62,6 +62,11 @@ jobs:
           BASE=$(git rev-parse HEAD)
           git config --unset-all http.https://github.com/.extraheader || true
           git remote add dsh-ext "https://x-access-token:${DSH_EXT_TOKEN}@github.com/Zhidao-Lab-OSS/awesome-dsh-plugins.git" || true
+          # 可选镜像与 refresh-stars 使用同一策略。只有 origin 成功后才会到这里。
+          if ! git ls-remote --exit-code -q dsh-ext refs/heads/main >/dev/null 2>&1; then
+            echo "::warning title=refresh-featured 镜像跳过::组织镜像 main 不可达，请检查仓库地址和令牌权限。本轮只更新 origin。"
+            exit 0
+          fi
           git fetch dsh-ext main
           # 双仓历史分叉：不做整仓 rebase，只在 org main 之上同步策展目录；
           # 星标区块归本链，渲染区块归 Bot B（幂等渲染自愈），区块不重叠

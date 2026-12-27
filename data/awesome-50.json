@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-02",
+ "updated": "2026-12-27",
  "source": "雷达 k8s 运行级实测（PLUGINS-ALL.md）+ 联网调研交叉验证（量子位 / awesome-dsh-plugin / dshfind / linux.do）",
  "contract": "成员与分类人工策展，bot 只刷新星标不改成员；常规类目门槛 ≥15★；智力增强类经人工点名收录、豁免星标门槛（功能稀缺性优先）；verdict: ok=运行级可用, pending=待定, incompatible=需适配, untested=未测, null=无雷达判定",
  "categories": [
@@ -105,12 +105,6 @@
      "name": "deepseek-harness-desktop",
      "verdict": "ok",
      "desc": "Tauri 桌面版：5MB 安装包零环境配置，Win/macOS/Linux"
-    },
-    {
-     "repo": "hust-open-atom-club/oh-dsh",
-     "name": "oh-dsh",
-     "verdict": "ok",
-     "desc": "社区发行版：桌面/Web/TUI 三形态统一体验"
     },
     {
      "repo": "huiliyi37/dsh-tianshu-tui",

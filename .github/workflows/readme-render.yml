@@ -23,9 +23,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
-      - name: Render README from latest snapshot
-        run: python3 scripts/render-readme-from-snapshot.py
+      # PR 可能在异步检查启动前就被合并。发布前在本工作流内检查输入和实际产物。
+      - name: Validate inputs and render latest snapshot
+        run: |
+          python3 -m pip install --quiet jsonschema
+          python3 scripts/validate_contracts.py .
+          python3 scripts/render-readme-from-snapshot.py
 
       - name: Create PR if changed
         env:
@@ -37,14 +44,16 @@ jobs:
             echo "无变化（快照与 README 已对齐）"
             exit 0
           fi
+          python3 scripts/export-data.py .
+          python3 scripts/validate_contracts.py . --rendered
+          SNAP=$(python3 -c 'import json; print(json.load(open("data/latest.json"))["snapshot_run_id"])')
           BR="readme/render-$(date -u +%Y%m%dT%H%M%SZ)"
           git checkout -b "$BR"
-          python3 scripts/export-data.py .
           git add README.md PLUGINS-ALL.md CHANGELOG.md data/latest.json data/plugins-all.json catalog/all/ assets/tile-ok.svg assets/tile-adapt.svg assets/tile-test.svg
-          git commit -m "readme-render: 从快照 $(ls -t data/snapshots | head -1 | sed 's/.json//') 渲染（Bot B，merge 门控）"
+          git commit -m "readme-render: 从快照 $SNAP 渲染（Bot B，merge 门控）"
           git push origin "$BR"
           gh pr create --base main --head "$BR" \
-            --title "[Readme-Render-Bot] README 渲染自快照 $(ls -t data/snapshots | head -1 | sed 's/.json//')" \
+            --title "[Readme-Render-Bot] README 渲染自快照 $SNAP" \
             --body "PR 类别：bot README 渲染（豁免插件登记模板）。
             数据源：本仓 \`data/snapshots/\` 最新已合并快照（渲染器只读快照，不访问外部流）——数字对齐由 run_id 锚定保证。
             由 \`readme-render\` workflow 在快照合入 main 后自动触发。" \
