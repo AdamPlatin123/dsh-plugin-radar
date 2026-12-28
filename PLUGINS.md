@@ -10,6 +10,7 @@
 
 | 插件 | 仓库 | 说明 | 运行级 |
 |---|---|---|---|
+| dsh-intent-tree | [chenlaoer288/dsh-intent-tree](https://github.com/chenlaoer288/dsh-intent-tree) | 长会话原意进程树与压缩保真度审计（v0.5.0，适配 DSH 0.2~0.4）：主/支线自动梳理、融合官方任务树与分段进度条、原意锚点防遗忘守护、压缩保真审计、回读握手交接包、上下文锯齿雷达、无损原文透视、轨迹定位、跨屏独立浮窗与竖向小屏适配；零运行时依赖 | 待测 |
 | dsh-xiaomi-tts | [ppy-web/dsh-plugin-xiaomi-mimo-tts](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts) | Xiaomi MiMo TTS 语音朗读：预置/自定义音色、PCM 流式播放、MP3/WAV 完整音频与浏览器语音双向兜底；支持 MiMo 优先/本地优先/关闭本地语音 | 待测 |
 | dsh-wps | [zhengjy01/dsh-wps](https://github.com/zhengjy01/dsh-wps) | WPS / 金山文档云文档集成（官方 SkillHub MCP，mcp__wps__* 工具） | agent |
 | dsh-vercel-mcp | [zhengjy01/dsh-vercel-mcp](https://github.com/zhengjy01/dsh-vercel-mcp) | Vercel MCP connection for DSH: official OAuth 2.0 client flow against mcp.vercel.com; Vercel platform tools under mcp__vercel__* | 待测 |
