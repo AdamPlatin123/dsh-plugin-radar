@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """render-readme-from-snapshot.py — Bot B：从已合并快照渲染 README（仓库内运行，零外部依赖）。
 
-契约：从已合并快照和统一聚合结果生成，绝不访问网络/指标流。
-新布局只替换 AUTO:summary 摘要区块；无新布局标记的历史首页走兼容路径。
+契约：只读 data/snapshots/*.json（取 run_id 最新），绝不访问网络/指标流。
 渲染面（中英两版 README 同步渲染；语言专属正则不命中即安全跳过）：
   三徽章 + 证据层运行级行 + AUTO:pipeline 活数字图（中文版）+ 「数据截至」锚（中文版）
   + 头部数字面 + 目录对账 + 生态快照块头行/报告链接。
@@ -89,79 +88,13 @@ def fmt(x):
     return "—" if x is None else str(x)
 
 
-def summary_bounds(text):
-    """Validate the single owned summary block before any generation or writes."""
-    start, end = '<!-- AUTO:summary:START -->', '<!-- AUTO:summary:END -->'
-    if text.count(start) != 1 or text.count(end) != 1:
-        raise ValueError('README 必须包含唯一的一对摘要标记')
-    left, right = text.index(start), text.index(end)
-    if right < left:
-        raise ValueError('README 摘要标记次序错误')
-    return left + len(start), right
-
-
-def render_summary(text, canonical, snapshot):
-    """Replace only the summary with final deduplicated counts and snapshot time."""
-    left, right = summary_bounds(text)
-    if canonical.get('schema') != 'radar-canonical/v1':
-        raise ValueError('聚合数据格式错误')
-    export = canonical['export']
-    anchor = export['anchor_run_id']
-    if (not isinstance(anchor, str) or not re.fullmatch(r'\d{8}T\d{6}Z', anchor)
-            or snapshot['run_id'] != anchor):
-        raise ValueError('摘要快照与聚合锚点不一致')
-    timestamp = snapshot['generated_at']
-    datetime.fromisoformat(timestamp.replace('Z', '+00:00'))
-    rows = export['rows']
-    verdicts = ('ok', 'incompatible', 'pending', 'untested')
-    counts = Counter(row['verdict'] for row in rows)
-    if set(counts) - set(verdicts):
-        raise ValueError('已定位清单含非四档判定')
-    repos = [row['repo'].lower() for row in rows]
-    if len(set(repos)) != len(rows):
-        raise ValueError('聚合清单存在重复仓库')
-    if any(export['stats'][key] != counts[key] for key in verdicts):
-        raise ValueError('四档统计与最终明细不一致')
-    # The aggregate does not provide complete per-row version evidence.
-    block = (
-        f'\n\n快照：`{anchor}` · 快照时间：{bj(timestamp)}。'
-        '此摘要由已合并快照对应的聚合结果自动生成。\n\n'
-        '| 已定位、按仓库去重后的清单 | 条数 |\n|---|---:|\n'
-        f'| 全量记录 | {len(rows):,} |\n'
-        f'| 可用记录 | {counts["ok"]:,} |\n'
-        f'| 不兼容记录 | {counts["incompatible"]:,} |\n'
-        f'| 待定记录 | {counts["pending"]:,} |\n'
-        f'| 未测记录 | {counts["untested"]:,} |\n\n'
-        '四档合计等于全量清单条数。仓库消亡、定位歧义等监测计数在清单之外，'
-        '见[数据状态接口](https://raw.githubusercontent.com/AdamPlatin123/'
-        'dsh-plugin-radar/main/data/latest.json)。逐条测试版本证据尚未完整公开。\n\n'
-    )
-    return text[:left] + block + text[right:]
-
-
 def main():
     snap = latest_snapshot()
-    if (not isinstance(snap, dict)
-            or snap.get("schema") not in ("radar-snapshot/1", "radar-snapshot/2")
-            or any(not isinstance(snap.get(k), dict)
-                   for k in ("verdict", "discovery", "clone", "test", "deliver"))
-            or not isinstance(snap.get("run_id"), str) or not snap["run_id"]
-            or not isinstance(snap.get("generated_at"), str) or not snap["generated_at"]):
-        # 安全停旧 = 不写任何产物并显式非零退出（曾打印后继续索引 snap → NoneType/KeyError 崩栈）
-        print("[render] 无有效快照（radar-snapshot/*）— 保持 README 现状（安全停旧）")
-        return 1
+    if not snap or not str(snap.get("schema", "")).startswith("radar-snapshot/"):
+        print("[render] 无有效快照（radar-snapshot/1）— 保持 README 现状（安全停旧）")
 
     v, d, c, t, dl = (snap[k] for k in ("verdict", "discovery", "clone", "test", "deliver"))
     topo = snap.get("topology", {})
-
-    readme_text = (ROOT / 'README.md').read_text()
-    summary_layout = '<!-- README:layout:v2 -->' in readme_text
-    if summary_layout:
-        try:
-            summary_bounds(readme_text)
-        except ValueError as error:
-            print(f'[render] {error}，保留现有产物', file=sys.stderr)
-            return 1
 
     # ⓪ 全量清单随每轮快照重生成（PLUGINS-ALL.md），并取九类分布供目录摘要卡使用；
     #    global.un = 登记兜底口径的未测数（快照 catalog 不产 ⏳，磁贴未测恒 0 的修复数据源）
@@ -173,44 +106,11 @@ def main():
         domain_stats = stats.get('domains') or stats   # 兼容旧返回结构（裸 dict）
         g_un = (stats.get('global') or {}).get('un')
     except Exception as _e:
-        if summary_layout:
-            print(f'[render] 聚合生成失败，保留 README: {_e}', file=sys.stderr)
-            return 1
         print(f"[render] WARN 清单生成跳过: {_e}")
         domain_stats = {}
-    if summary_layout:
-        try:
-            canonical = json.loads((ROOT / 'generated/current/canonical.json').read_text())
-            anchor = canonical['export']['anchor_run_id']
-            if not isinstance(anchor, str) or not re.fullmatch(r'\d{8}T\d{6}Z', anchor):
-                raise ValueError('无有效聚合快照锚点')
-            snapshot = json.loads((SNAP_DIR / f'{anchor}.json').read_text())
-            updated = render_summary(readme_text, canonical, snapshot)
-        except (OSError, ValueError, KeyError, TypeError, AttributeError) as error:
-            print(f'[render] 摘要生成失败，保留 README: {error}', file=sys.stderr)
-            return 1
-        (ROOT / 'README.md').write_text(updated)
-        print(f'[render] 摘要更新，快照={anchor}；摘要外内容保持原样')
-    # 2026-09-16 双语合并：README 单文件化（中文行+英文行交错），en-US 转存根
-    for path in (() if summary_layout else (ROOT / "README.md",)):
-        is_zh = True
+    for path in (ROOT / "README.md", ROOT / "README.en-US.md"):
+        is_zh = path.name == "README.md"
         t_readme = path.read_text()
-
-
-        # ⓪ 去重自愈：徽章行与三色磁贴行历史曾叠出双份（数字不同轮互相打架）——
-        #    渲染前收敛为单份（徽章行保留首行；中文磁贴保留最后一组=最新插入；英文行同理）
-        def _dedup_lines(t, pattern, keep='first'):
-            lines = t.split('\n')
-            idx = [i for i, l in enumerate(lines) if re.match(pattern, l)]
-            if len(idx) > 1:
-                drop = idx[1:] if keep == 'first' else idx[:-1]
-                for i in reversed(drop):
-                    del lines[i]
-                t = '\n'.join(lines)
-            return t
-        t_readme = _dedup_lines(t_readme, r'^\[!\[confirmed\].*$')
-        t_readme = _dedup_lines(t_readme, r'^\[!\[运行级可用\].*$', keep='last')
-        t_readme = _dedup_lines(t_readme, r'^\[!\[runtime OK\].*$', keep='last')
 
         # ① 三徽章（两版通用）
         t_readme = re.sub(r"badge/confirmed-\d+", f"badge/confirmed-{fmt(c.get('plugins'))}", t_readme)
@@ -225,49 +125,40 @@ def main():
         n_inc = vcnt.get("⚠️ 待定", 0) or vcnt.get("待定", 0)
         n_un = g_un if isinstance(g_un, int) else vcnt.get("⏳ 未测", 0)
         img = str(v.get("cur_image", "") or "").strip()
-        try:  # 版本对齐：优先 runner 实测多版本中的最新（results.runner_image_digest 聚合）
-            import json as _j
-            _rv = _j.loads((ROOT / "data" / "runner-versions.json").read_text())
-            img = f"dsh-test-runner:{_rv.get('latest') or img}" if _rv.get('latest') else img
-        except Exception:
-            pass
         ver = (img.split(":", 1)[1] if ":" in img else img).replace("-", "--")
         n_test = n_inc + n_un
+
+        def _quote(s):
+            from urllib.parse import quote as _q
+            return _q(str(s), safe="")
 
         def _badge(label, count, color, ver_str):
             msg = f"{label}_{count}-{ver_str}" if ver_str else f"{label}-{count}"
             return f"https://img.shields.io/badge/{msg}-{color}"
 
-        # 按版本分离的判定表（替代混合磁贴——用户需求：多主线版本各自独立呈现）
-        #     数据源 runner-versions.json（逐条 runner_image_digest 聚合），每版本独立计数
-        try:
-            _rvd2 = _j.loads((ROOT / "data" / "runner-versions.json").read_text()) if '_j' in dir() else {}
-        except Exception:
-            _rvd2 = {}
-        _lt2 = _rvd2.get("latest") or ""
-        def _vk2(t):
-            m2 = re.match(r"(\d+)\.(\d+)\.(\d+)-rc\.(\d+)$", t)
-            return (int(m2.group(1)), int(m2.group(2)), int(m2.group(3)), int(m2.group(4))) if m2 else (0, 0, 0, 0)
-        _vs2 = sorted(_rvd2.get("versions", {}).items(), key=lambda kv: (kv[0] == _lt2, _vk2(kv[0])), reverse=True)
-        _vrows = []
-        for _t2, _c2 in _vs2:
-            if sum(_c2.values()) < 5:
-                continue  # 孤儿版本（<5 条）过滤——如 digest 标签为 latest 的历史残留
-            _ok2 = _c2.get("ok", 0); _bad2 = _c2.get("fail", 0); _inc2 = _c2.get("inc", 0) + _c2.get("untested", 0)
-            _tag2 = f"**{_t2}**（最新 / latest）" if _t2 == _lt2 else _t2
-            _vrows.append(f"| {_tag2} | {_ok2} | {_bad2} | {_inc2} | {_ok2 + _bad2 + _inc2} |")
-        _vtable = ("**判定按 runner 版本分离 / verdicts by runner version：**\n\n"
-                   "| runner 版本 / version | 可用 / OK | 需适配 / adapt | 在测 / testing | 小计 / total |\n"
-                   "|---|---:|---:|---:|---:|\n" + "\n".join(_vrows) + "\n"
-                   f"| **累计 / cumulative** | **{n_ok}** | **{n_bad}** | **{n_test}** | **{n_ok + n_bad + n_test}** |")
-        # 幂等重建：先删旧表格（若有），再替换旧磁贴行（若有）——两者取其一即可；
-        # 尾部 \n* 消费旧表后的全部连续空行（\n? 每轮遗留一个空行，重复渲染逐轮累积）
-        t_readme = re.sub(r"\*\*判定按 runner 版本分离[\s\S]*?\| \*\*累计 / cumulative\*\*[^\n]*\n*", "", t_readme, count=1)
-        t_readme = re.sub(r"^\[!\[运行级可用\][^\n]*\n(?:^$\n)?(?:^\[!\[runtime OK\][^\n]*\n)?(?:^$\n)?",
-                          _vtable + "\n\n", t_readme, count=1, flags=re.M)
-        # 双保险：若旧磁贴与旧表格都已被清但表格未插入（首次迁移），在 confirmed 徽章行后插入
-        if '判定按 runner 版本分离' not in t_readme:
-            t_readme = re.sub(r"(^\[!\[confirmed\][^\n]*\n)", r"\1\n" + _vtable.replace("\\", "\\\\") + "\n\n", t_readme, count=1, flags=re.M)
+        # 各版本对照磁贴（2026-09-07）：results 实测 digest 分组，历史版本组保留展示
+        _vt = (stats.get("version_tiles") or []) if isinstance(stats, dict) else []
+        _vt_html = ""
+        if _vt:
+            _parts = []
+            for _g in _vt:
+                _v = _g["ver"]
+                _short = _v.replace("0.", "", 1).replace("-rc.", "r")
+                _rate = _g["ok"] * 100 // max(_g["ok"] + _g["bad"], 1)
+                _color = "brightgreen" if _rate >= 60 else ("yellow" if _rate >= 30 else "red")
+                _parts.append(f"[![{_short}](https://img.shields.io/badge/{_quote(_short)}-{_quote(f'{chr(9989)}{_g[chr(111)+chr(107)]} · {chr(10060)}{_g[chr(98)+chr(97)+chr(100)]}')}-{_color})](#2-看懂状态统一四档口径)")
+            _label = "历史版本对照" if is_zh else "version history"
+            _vt_html = f"**{_label}**：" + " ".join(_parts)
+        if is_zh:
+            tiles = (f"[![运行级可用]({_badge('运行级可用', n_ok, 'brightgreen', ver)})](#2-看懂状态统一四档口径) "
+                     f"[![待测]({_badge('待测', n_test, 'lightgrey', ver)})](#2-看懂状态统一四档口径) "
+                     f"[![需适配]({_badge('需适配', n_bad, 'yellow', ver)})](#2-看懂状态统一四档口径)")
+            t_readme = re.sub(r"^\[!\[运行级可用\][^\n]*$", lambda _: (tiles + "\n" + _vt_html) if _vt_html else tiles, t_readme, count=1, flags=re.M)
+        else:
+            tiles = (f"[![runtime OK]({_badge('runtime_OK', n_ok, 'brightgreen', ver)})](#2-understand-status-unified-4-tier-scale) "
+                     f"[![to test]({_badge('to_test', n_test, 'lightgrey', ver)})](#2-understand-status-unified-4-tier-scale) "
+                     f"[![needs adapt]({_badge('needs_adapt', n_bad, 'yellow', ver)})](#2-understand-status-unified-4-tier-scale)")
+            t_readme = re.sub(r"^\[!\[runtime OK\][^\n]*$", lambda _: (tiles + "\n" + _vt_html) if _vt_html else tiles, t_readme, count=1, flags=re.M)
         t_readme = re.sub(r"(（当前 `)[0-9A-Za-z]+(`)", rf"\g<1>{snap['run_id']}\g<2>", t_readme, count=1)
         t_readme = re.sub(r"(currently `)[0-9A-Za-z]+(`)", rf"\g<1>{snap['run_id']}\g<2>", t_readme, count=1)
 
@@ -307,13 +198,10 @@ def main():
         # ④ 数据截至锚（中英双版同步维护；对应标题不存在的版本正则不命中、安全跳过）
         anchor_line = f"> 数据截至快照 `{snap['run_id']}`（{bj(snap.get('generated_at', ''))} · 分类器 {snap.get('classifier', '')}）"
         anchor_en = f"> Data as of snapshot `{snap['run_id']}` ({bj(snap.get('generated_at', ''))} · classifier {snap.get('classifier', '')})"
-        # 双语布局：标题后紧跟英文副行（无空行），锚对（中+英）整体重写
         t_readme = re.sub(r">\s*数据截至快照 `[^\n]*\n+", "", t_readme)
-        t_readme = re.sub(r">\s*[\* ]*Data as of snapshot[^\n]*\n+", "", t_readme)
-        anchor_pair = (anchor_line + "\n"
-                       f"> *Data as of snapshot — currently `{snap['run_id']}` "
-                       f"({bj(snap.get('generated_at', ''))} · classifier {snap.get('classifier', '')})*")
-        t_readme = re.sub(r"(## 工作原理\n)", lambda m: m.group(1) + anchor_pair + "\n", t_readme, count=1)
+        t_readme = re.sub(r">\s*Data as of snapshot `[^\n]*\n+", "", t_readme)
+        t_readme = re.sub(r"(## 工作原理\n)\n+", "\\1\\n" + anchor_line.replace("\\", "\\\\") + "\\n\\n", t_readme, count=1)
+        t_readme = re.sub(r"(## How it works\n)\n+", "\\1\\n" + anchor_en.replace("\\", "\\\\") + "\\n\\n", t_readme, count=1)
 
         # ④b 开头数字面（中文文案；英文头部走 EN 专属正则）
         cand_n = d.get("candidates") or 0
@@ -349,19 +237,6 @@ def main():
             print(f"[render] WARN 目录对账跳过: {_e}")
 
         # ④d 生态快照块：头行时间戳 / 静态轨行 / 跟踪 PR / 报告链接（两版块内均中文）
-        try:
-            _rvd = _j.loads((ROOT / "data" / "runner-versions.json").read_text()) if '_j' in dir() else {}
-        except Exception:
-            _rvd = {}
-        def _vk(t):
-            m = re.match(r"(\d+)\.(\d+)\.(\d+)-rc\.(\d+)$", t)
-            return (int(m.group(1)), int(m.group(2)), int(m.group(3)), int(m.group(4))) if m else (0, 0, 0, 0)
-        _vt = _rvd.get("latest") or ""
-        _vd = " · ".join(f"{t} ({sum(c.values())})" for t, c in sorted(_rvd.get("versions", {}).items(),
-                      key=lambda kv: (kv[0] == _vt, _vk(kv[0])), reverse=True)[:6])
-        t_readme = re.sub(r"^> 按版本分解[^\n]*\n*", "", t_readme, flags=re.M)
-        t_readme = re.sub(r"(渲染于快照 [0-9A-Za-z]+（[^\n]*）)",
-                          f"\\g<0>\n> 按版本分解 / by runner version：{_vd}" if _vd else "\\g<0>", t_readme, count=1)
         t_readme = re.sub(r"(更新于 [0-9-]+ [0-9:]+[^\n]*|渲染于快照 [0-9A-Za-z]+（[^\n]*）)",
                           f"渲染于快照 {snap['run_id']}（{bj(snap['generated_at'], '%Y-%m-%d %H:%M')}）· 数据源 data/snapshots/（渲染即对齐）",
                           t_readme, count=1)
@@ -385,21 +260,21 @@ def main():
         # ④f 分类目录摘要卡：AUTO:catalog 整块重建为九类摘要列表（明细在 PLUGINS-ALL.md，根治大表格挤压）
         if domain_stats:
             if is_zh:
-                cards = ["逐插件明细（判定 · 定位 · 星标）按域分页见 **[PLUGINS-ALL.md](PLUGINS-ALL.md)** 索引。", ""]
+                cards = ["逐插件明细（判定 · 定位 · 星标）见 **[PLUGINS-ALL.md](PLUGINS-ALL.md)**。", ""]
                 for dom, s in domain_stats.items():
                     if not s["total"]:
                         continue
-                    dom_path = f"catalog/all/{dom.split(' ', 1)[-1]}.md".replace(" ", "%20")
+                    anchor = gh_slug(dom + f'（{s["total"]}）')
                     cards.append(f'- **{dom}**（{s["total"]}）— 可用 {s["ok"]} · 不兼容 {s["bad"]} · '
-                                 f'待定 {s["inc"]} · 未测 {s["un"]} · 监测 {s["watch"]} — [明细]({dom_path})')
+                                 f'待定 {s["inc"]} · 未测 {s["un"]} · 监测 {s["watch"]} — [明细](PLUGINS-ALL.md#{anchor})')
             else:
-                cards = ["Per-plugin details (verdict · location · stars) paginated per domain — index in **PLUGINS-ALL.md**.", ""]
+                cards = ["Per-plugin details (verdict · location · stars) in **PLUGINS-ALL.md**.", ""]
                 for dom, s in domain_stats.items():
                     if not s["total"]:
                         continue
-                    dom_path = f"catalog/all/{dom.split(' ', 1)[-1]}.md".replace(" ", "%20")
+                    anchor = gh_slug(dom + f'（{s["total"]}）')
                     cards.append(f'- **{dom}**（{s["total"]}）— OK {s["ok"]} · incompatible {s["bad"]} · '
-                                 f'pending {s["inc"]} · untested {s["un"]} · watching {s["watch"]} — [details]({dom_path})')
+                                 f'pending {s["inc"]} · untested {s["un"]} · watching {s["watch"]} — [details](PLUGINS-ALL.md#{anchor})')
             block = "<!-- AUTO:catalog:START -->\n\n" + "\n".join(cards) + "\n\n<!-- AUTO:catalog:END -->"
             t_readme = re.sub(r"<!-- AUTO:catalog:START -->[\s\S]*?<!-- AUTO:catalog:END -->",
                               lambda _: block, t_readme, count=1)
@@ -420,11 +295,8 @@ def main():
             i2 = ct.find("## ")
             cl.write_text(ct[:i2] + entry + ct[i2:] if i2 >= 0 else entry + ct)
 
-    if summary_layout:
-        print('[render] 首页摘要、完整目录与快照变更日志更新完成')
-    else:
-        print(f"[render] run_id={snap['run_id']} · 徽章 confirmed-{c.get('plugins')}/tested-{v.get('total')} · "
-              f"判定 {v.get('pass')}/{v.get('fail')}/{v.get('inc')} · 双文件渲染完成")
+    print(f"[render] run_id={snap['run_id']} · 徽章 confirmed-{c.get('plugins')}/tested-{v.get('total')} · "
+          f"判定 {v.get('pass')}/{v.get('fail')}/{v.get('inc')} · 双文件渲染完成")
     return 0
 
 
