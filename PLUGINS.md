@@ -274,6 +274,7 @@
 | KISS_Law-DSH | [Shaky77/KISS_Law-DSH](https://github.com/Shaky77/KISS_Law-DSH) | 唯稳律英文版 KISS's Law（守真·稳态 / Keep Integrity & Steady State's Law）——与中文主仓 weiwen-law-dsh 同构的通用型因果裁决中间件（白箱呈现）：R→S→D→H→M 五元因果链白箱裁决引擎，给 DSH Agent 挂 7 白箱工具 + 3 道硬性闸门 + 1 只读审计钩（模型之外、执行之内，不侵内 H）；跨 12 场景双模型（DeepSeek + mock）实测、npm test 332/332 全绿；AGPL-3.0 / 双许可 | 待测 |
 | dsh-oh-my-claude | [lcestou/dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) | 把已登录的 Claude Code CLI 作为 dsh 的 LLM 供应商（stream-json）：实时模型列表、按会话恢复、审批中转、图片、记忆/回退/变更面板、远程 SSH 主机上的工作区；npm `dsh-oh-my-claude` | 待测 |
 | dsh-remote-wecom | [lukeinx/dsh-remote-wecom](https://github.com/lukeinx/dsh-remote-wecom) | 企业微信智能机器人遥控 DSH Desktop：手机上切会话与模型、收任务结果和生成的文件、审批与回答提问、插话和长期目标；Desktop 设置页扫码创建机器人并自动认主，Desktop 未开时可暂存消息并后台拉起（macOS）；npm `dsh-remote-wecom` | 待测 |
+| dsh-line-bot | [lxwxy62-design/dsh-line-bot](https://github.com/lxwxy62-design/dsh-line-bot) | 微信（iLink）与 QQ 私聊双通道插件：Web 设置面板、定时提醒（`bindingVersion` 防错投）、免打扰通知、SQLite 回执核对、脱敏备份恢复与 Windows 事务安装器；Release 包不含第三方 `node_modules/` | 待测 |
 
 ## 🛠 基础设施
 
